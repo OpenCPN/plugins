@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin version="1">
+  <name>Sync</name>
+  <version>0.6.0</version>
+  <release>0</release>
+  <summary>Keeps several OpenCPN instances in step: view, routes, NMEA data</summary>
+
+  <api-version>1.20</api-version>
+  <open-source>yes</open-source>
+  <author>beret</author>
+  <source>https://github.com/berecik/sync_pi</source>
+  <info-url>https://github.com/berecik/sync_pi/blob/v0.6.0/README.md</info-url>
+
+  <description>Keeps several running OpenCPN instances in step, on one boat or
+across networks: chart position and zoom, display switches, waypoints and
+routes. What one instance receives (NMEA 0183, AIS, NMEA 2000) is shared with
+the others. Nodes find each other without configuration, over the local
+networks, across VPNs, and through a shared NMEA 2000 or NMEA 0183 bus. A
+built-in gateway serves browsers and phones. Needs OpenCPN 5.12 or later;
+sharing of NMEA 2000 data needs 5.14. Experimental: not yet tested on real
+instrument buses.</description>
+
+  <target>flatpak-x86_64</target>
+  <target-version>25.08</target-version>
+  <target-arch>x86_64</target-arch>
+  <tarball-url>https://github.com/berecik/sync_pi/releases/download/v0.6.0/Sync-0.6.0_flatpak-x86_64-25.08-x86_64.tar.gz</tarball-url>
+  <tarball-checksum>d6fb272071defdd602d52ff430f24d5229548100aeb600bad93d027f29e00503</tarball-checksum>
+</plugin>
