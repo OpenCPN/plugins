@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <plugin version="1">
   <name> WeatherRouting </name>
-  <version> 1.50.8 </version>
+  <version> 1.50.9 </version>
   <release> 0 </release>
   <summary>Ten routing methods, including Wayfinder and opt-in Cowboy.</summary>
 
@@ -14,13 +14,13 @@
     Plan sailing passages in OpenCPN using boat polars, GRIB forecasts and optional climatology. Compare routes across ten routing methods, optimise departure times, and review wind, current and wave exposure. Includes shoreline avoidance and optional chart-backed safety checks on compatible OpenCPN hosts.
   </description>
 
-  <target>flatpak-aarch64</target>
-  <build-target>flatpak</build-target>
+  <target>darwin-wx32</target>
+  <build-target>darwin</build-target>
   <build-gtk />
-  <target-version>25.08</target-version>
-  <target-arch>aarch64</target-arch>
+  <target-version>15.3.2</target-version>
+  <target-arch>arm64</target-arch>
   <tarball-url>
-    https://dl.cloudsmith.io/public/opencpn/weather-routing-prod/raw/names/weather_routing_pi-1.50.8-flatpak-aarch64-25.08-aarch64-tarball/versions/1.50.8+21966.8d792ee/weather_routing_pi-1.50.8-aarch64_flatpak-25.08.tar.gz
+    https://dl.cloudsmith.io/public/opencpn/weather-routing-prod/raw/names/weather_routing_pi-1.50.9-darwin-wx32-15.3.2-arm64-tarball/versions/1.50.9+22080.152b601/weather_routing_pi-1.50.9-darwin-wx32-arm64-15.3.2-macos-arm64.tar.gz
   </tarball-url>
   <info-url>https://github.com/rgleason/weather_routing_pi</info-url>
 </plugin>
