@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<plugin version="1">
+  <name> WeatherRouting </name>
+  <version> 1.50.8 </version>
+  <release> 0 </release>
+  <summary>Ten routing methods, including Wayfinder and opt-in Cowboy.</summary>
+
+  <api-version> 1.21 </api-version>
+  <open-source> yes </open-source>
+  <author> Sean d'Epagnier; Weather Routing Plugin Team </author>
+  <source>https://github.com/rgleason/weather_routing_pi</source>
+
+  <description>
+    Plan sailing passages in OpenCPN using boat polars, GRIB forecasts and optional climatology. Compare routes across ten routing methods, optimise departure times, and review wind, current and wave exposure. Includes shoreline avoidance and optional chart-backed safety checks on compatible OpenCPN hosts.
+  </description>
+
+  <target>flatpak-x86_64</target>
+  <build-target>flatpak</build-target>
+  <build-gtk />
+  <target-version>25.08</target-version>
+  <target-arch>x86_64</target-arch>
+  <tarball-url>
+    https://dl.cloudsmith.io/public/opencpn/weather-routing-prod/raw/names/weather_routing_pi-1.50.8-flatpak-x86_64-25.08-x86_64-tarball/versions/1.50.8+21966.8d792ee/weather_routing_pi-1.50.8-x86_64_flatpak-25.08.tar.gz
+  </tarball-url>
+  <info-url>https://github.com/rgleason/weather_routing_pi</info-url>
+</plugin>
