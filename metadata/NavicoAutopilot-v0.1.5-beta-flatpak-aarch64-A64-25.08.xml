@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- https://github.com/OpenCPN/OpenCPN/actions/runs/45136258737 -->
+<!-- https://github.com/OpenCPN/OpenCPN/actions/runs/50371374956 -->
 <plugin version="1">
   <name> NavicoAutopilot </name>
-  <version> v0.1.4-alpha </version>
+  <version> v0.1.5-beta </version>
   <release> 0 </release>
   <summary> Control a B&amp;&amp;G or Simrad (Navico) autopilot over NMEA 2000 </summary>
 
-  <api-version> 1.18 </api-version>
+  <api-version> 1.20 </api-version>
   <open-source> yes </open-source>
   <author> xanderburchartz </author>
   <source> https://github.com/xanderburchartz/navico_autopilot_pi </source>
@@ -20,9 +20,9 @@ OpenCPN itself, so any gateway OpenCPN can transmit through works. Each
 button press sends one command.
  </description>
 
-  <target>android-arm64</target>
-  <target-version>16</target-version>
-  <target-arch>arm64</target-arch>
-  <tarball-url> https://github.com/xanderburchartz/navico_autopilot_pi/releases/download/v0.1.4-alpha/NavicoAutopilot-v0.1.4-alpha_android-arm64-16-arm64.tar.gz </tarball-url>
-  <tarball-checksum> 4a43f645f2258a451c6e025527c58db2dad7af43feae5ac1553b7525eca2c03f </tarball-checksum>
+  <target>flatpak-aarch64</target>
+  <target-version>25.08</target-version>
+  <target-arch>aarch64</target-arch>
+  <tarball-url> https://github.com/xanderburchartz/navico_autopilot_pi/releases/download/v0.1.5-beta/NavicoAutopilot-v0.1.5-beta_flatpak-aarch64-25.08-aarch64.tar.gz </tarball-url>
+  <tarball-checksum> 21f9b5fe72438b166f5e573412c8727e6e87aa38b78d647e802576692103d3b1 </tarball-checksum>
 </plugin>
