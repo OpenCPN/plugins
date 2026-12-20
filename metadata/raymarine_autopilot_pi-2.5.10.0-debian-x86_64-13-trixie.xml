@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <plugin version="1">
   <name> Raymarine autopilot </name>
-  <version> 2.5.5.0 </version>
+  <version> 2.5.10.0 </version>
   <release> 0 </release>
   <summary> Control a Raymarine Autopilot </summary>
 
@@ -14,13 +14,13 @@
     Control Raymarine Autopilot using a NMEA0183 to ST1 Converter or NMEA2000 for EVO
   </description>
 
-  <target>darwin-wx32</target>
-  <build-target>darwin</build-target>
+  <target>debian-x86_64</target>
+  <build-target>debian</build-target>
   <build-gtk />
-  <target-version>14.3.1</target-version>
-  <target-arch>arm64;x86_64</target-arch>
+  <target-version>13</target-version>
+  <target-arch>x86_64</target-arch>
   <tarball-url>
-    https://dl.cloudsmith.io/public/opencpn/raymarine-autopilot-prod/raw/names/raymarine_autopilot_pi-2.5.5.0-darwin-wx32-arm64-x86_64-14.3.1-macos-tarball/versions/2.5.5.0+1674.26c3354/raymarine_autopilot_pi-2.5.5.0-darwin-wx32-arm64-x86_64-14.3.1-macos.tar.gz
+    https://dl.cloudsmith.io/public/opencpn/raymarine-autopilot-prod/raw/names/raymarine_autopilot_pi-2.5.10.0-debian-x86_64-13-trixie-tarball/versions/2.5.10.0+1788.eb643b2/raymarine_autopilot_pi-2.5.10.0-debian-x86_64-13-trixie.tar.gz
   </tarball-url>
   <info-url> https://opencpn-manuals.github.io/main/autopilot-rm/0.1/index.html </info-url>
 </plugin>
