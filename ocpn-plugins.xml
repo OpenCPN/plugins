@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
 <plugins>
   <version>0.0.0</version>
-  <date>2026-12-23 20:55</date>
+  <date>2026-12-24 03:24</date>
   <plugin version="1">
     <name>Launcher</name>
     <version>v1.4.0-beta1</version>
@@ -19,6 +19,24 @@
     <target-arch>armhf</target-arch>
     <tarball-url>https://dl.cloudsmith.io/public/nohal/launcher_pi-beta/raw/names/Launcher-v1.4.0-beta1-debian-armhf-A32-13-tarball/versions/v1.4.0-beta1/Launcher-v1.4.0-beta1_debian-armhf-13-armhf.tar.gz</tarball-url>
     <tarball-checksum>502d0f524ad220768fbf7dde33dfd812f6fa170cf4031484e5c2f8689e25a289</tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name>DashboardSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>DashboardSK plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/dashboardsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
+    <description>DashboardSK plugin for OpenCPN
+</description>
+    <target>flatpak-aarch64</target>
+    <target-version>26.08</target-version>
+    <target-arch>aarch64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.5.0-beta1-flatpak-aarch64-A64-26.08-tarball/versions/v0.5.0-beta1/DashboardSK-v0.5.0-beta1_flatpak-aarch64-26.08-aarch64.tar.gz</tarball-url>
+    <tarball-checksum>2e1bc9b8380b86c40f35a28df4df54d067036db76cdb0f7d25d59c65eb96c982</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name>IACFleet</name>
@@ -59,24 +77,6 @@ NmeaConverter is a plugin where you can manipulate or add new nmea sentences. It
 https://dl.cloudsmith.io/public/opencpn/nmeaconverter-prod/raw/names/nmeaconverter_pi-1.4.15.0-android-armhf-16-android-armhf-tarball/versions/v1.4.15.0/nmeaconverter_pi-1.4.15.0-android-armhf-16-android-armhf.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/nmeaconvert.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>DashboardSK</name>
-    <version>v0.4.0-beta4</version>
-    <release>0</release>
-    <summary>DashboardSK plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/dashboardsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
-    <description>DashboardSK plugin for OpenCPN
-</description>
-    <target>flatpak-aarch64</target>
-    <target-version>25.08</target-version>
-    <target-arch>aarch64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.4.0-beta4-flatpak-aarch64-A64-25.08-tarball/versions/v0.4.0-beta4/DashboardSK-v0.4.0-beta4_flatpak-aarch64-25.08-aarch64.tar.gz</tarball-url>
-    <tarball-checksum>6e978aabd077afde03e396951301b65426bbef3ade5d40ce3599e1fa02801e55</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name>Launcher</name>
@@ -413,7 +413,7 @@ https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.
   </plugin>
   <plugin version="1">
     <name>ObjSearch</name>
-    <version>v0.30.0-beta1</version>
+    <version>v0.31.0-beta1</version>
     <release>0</release>
     <summary>Chart object search plugin for OpenCPN</summary>
     <api-version>1.18</api-version>
@@ -423,11 +423,11 @@ https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.
     <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
     <description>Vector chart object search  plugin for OpenCPN
 </description>
-    <target>debian-arm64</target>
-    <target-version>13</target-version>
-    <target-arch>arm64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.30.0-beta1-debian-arm64-A64-13-tarball/versions/v0.30.0-beta1/ObjSearch-v0.30.0-beta1_debian-arm64-13-arm64.tar.gz</tarball-url>
-    <tarball-checksum>9c5f7c15e35233a7deb05eb59bdaeb19c1e07717b2430dd5329bd6406276d332</tarball-checksum>
+    <target>debian-armhf</target>
+    <target-version>12</target-version>
+    <target-arch>armhf</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.31.0-beta1-debian-armhf-A32-12-tarball/versions/v0.31.0-beta1/ObjSearch-v0.31.0-beta1_debian-armhf-12-armhf.tar.gz</tarball-url>
+    <tarball-checksum>d1cea457d23929373875c898a89ae798e4fe31e7320e913da5c3676230c78cf8</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Admiralty Tide Tables Calculation </name>
@@ -815,6 +815,42 @@ https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.
     <info-url> https://opencpn.org/OpenCPN/plugins/draw.html </info-url>
   </plugin>
   <plugin version="1">
+    <name>ObjSearch</name>
+    <version>v0.31.0-beta1</version>
+    <release>0</release>
+    <summary>Chart object search plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/objsearch_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
+    <description>Vector chart object search  plugin for OpenCPN
+</description>
+    <target>flatpak-x86_64</target>
+    <target-version>25.08</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.31.0-beta1-flatpak-x86_64-25.08-tarball/versions/v0.31.0-beta1/ObjSearch-v0.31.0-beta1_flatpak-x86_64-25.08-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>b6e7f47ab04d0b6313965dbcc9f68276c65c30b5be8833587c02efb5797800b7</tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name>ObjSearch</name>
+    <version>v0.31.0-beta1</version>
+    <release>0</release>
+    <summary>Chart object search plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/objsearch_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
+    <description>Vector chart object search  plugin for OpenCPN
+</description>
+    <target>flatpak-aarch64</target>
+    <target-version>26.08</target-version>
+    <target-arch>aarch64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.31.0-beta1-flatpak-aarch64-A64-26.08-tarball/versions/v0.31.0-beta1/ObjSearch-v0.31.0-beta1_flatpak-aarch64-26.08-aarch64.tar.gz</tarball-url>
+    <tarball-checksum>c19026f7a73ded41816d1cfdde7d0e49a8a58e2a1d342eab66957c691b8886eb</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> Plots </name>
     <version> 2.3.13.0 </version>
     <release> 0 </release>
@@ -982,21 +1018,21 @@ OpenCPN support for S63 Vector Charts
   </plugin>
   <plugin version="1">
     <name>NSK</name>
-    <version>v0.4.0-beta1</version>
+    <version>v0.5.0-beta1</version>
     <release>0</release>
-    <summary>NMEA0183 to SignalK converter</summary>
+    <summary>NMEA0183 and NMEA2000 to SignalK converter</summary>
     <api-version>1.18</api-version>
     <open-source>yes</open-source>
     <author>Pavel Kalian</author>
     <source>https://github.com/nohal/nsk_pi</source>
     <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
-    <description>  NMEA0183 to SignalK converter
+    <description>  NMEA0183 and NMEA2000 to SignalK converter
 </description>
-    <target>darwin-wx32</target>
-    <target-version>10</target-version>
-    <target-arch>arm64;x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.4.0-beta1-darwin-wx32-universal-10-tarball/versions/v0.4.0-beta1/NSK-v0.4.0-beta1_darwin-wx32-10-arm64-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>e27446e8bc9ede09c2b7808e4f535f0a195e81ec0af3a493004ae57f0f50639e</tarball-checksum>
+    <target>flatpak-aarch64</target>
+    <target-version>25.08</target-version>
+    <target-arch>aarch64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.5.0-beta1-flatpak-aarch64-A64-25.08-tarball/versions/v0.5.0-beta1/NSK-v0.5.0-beta1_flatpak-aarch64-25.08-aarch64.tar.gz</tarball-url>
+    <tarball-checksum>4af97b28e49d7b9c0d51c5e04681831161ddf34890982f68cead7ff557bbd001</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> OCPN Draw </name>
@@ -1125,24 +1161,6 @@ Set deviation table to correct incoming nmea compass course to true course sente
 https://dl.cloudsmith.io/public/opencpn/deviation-prod/raw/names/deviation_pi-0.1.60.0-flatpak-x86_64-22.08-flatpak-tarball/versions/v0.1.60.0/deviation_pi-0.1.60.0-x86_64_flatpak-22.08.tar.gz
 </tarball-url>
     <info-url> https://opencpn-manuals.github.io/main/deviation/index.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>ObjSearch</name>
-    <version>v0.30.0-beta1</version>
-    <release>0</release>
-    <summary>Chart object search plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/objsearch_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
-    <description>Vector chart object search  plugin for OpenCPN
-</description>
-    <target>flatpak-aarch64</target>
-    <target-version>26.08</target-version>
-    <target-arch>aarch64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.30.0-beta1-flatpak-aarch64-A64-26.08-tarball/versions/v0.30.0-beta1/ObjSearch-v0.30.0-beta1_flatpak-aarch64-26.08-aarch64.tar.gz</tarball-url>
-    <tarball-checksum>b11817b79a56a68d9aa7311c19605b2b4355274e1102e8a53b73c70ef95c988c</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name>IACFleet</name>
@@ -1387,24 +1405,6 @@ https://dl.cloudsmith.io/public/opencpn/raymarine-autopilot-prod/raw/names/rayma
     <info-url> https://opencpn-manuals.github.io/main/autopilot-rm/0.1/index.html </info-url>
   </plugin>
   <plugin version="1">
-    <name>NSK</name>
-    <version>v0.4.0-beta1</version>
-    <release>0</release>
-    <summary>NMEA0183 to SignalK converter</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/nsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
-    <description>  NMEA0183 to SignalK converter
-</description>
-    <target>debian-arm64</target>
-    <target-version>13</target-version>
-    <target-arch>arm64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.4.0-beta1-debian-arm64-A64-13-tarball/versions/v0.4.0-beta1/NSK-v0.4.0-beta1_debian-arm64-13-arm64.tar.gz</tarball-url>
-    <tarball-checksum>a06c4ce7e5f608633f3cd8307f2f352b0960a9bbb8a2410c878e2562d0b823e0</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> o-charts </name>
     <version> v2.0.54_Beta </version>
     <release> 0 </release>
@@ -1597,24 +1597,6 @@ https://dl.cloudsmith.io/public/opencpn/tactics-prod/raw/names/tactics_pi-1.0.81
     <info-url> https://opencpn.org/OpenCPN/plugins/tactics.html </info-url>
   </plugin>
   <plugin version="1">
-    <name>DashboardSK</name>
-    <version>v0.4.0-beta4</version>
-    <release>0</release>
-    <summary>DashboardSK plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/dashboardsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
-    <description>DashboardSK plugin for OpenCPN
-</description>
-    <target>debian-x86_64</target>
-    <target-version>12</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.4.0-beta4-debian-x86_64-12-tarball/versions/v0.4.0-beta4/DashboardSK-v0.4.0-beta4_debian-x86_64-12-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>cc084c47b31c13e819ff949b2bbd0a811c3505c235610fbac34205e4999445f2</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> NmeaConverter_pi </name>
     <version> 1.4.15.0 </version>
     <release> 0 </release>
@@ -1697,6 +1679,24 @@ OCPN_DRAW (OD) is a plugin that extends the capability of OCPN to include non-st
 https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.11.2.1-debian-arm64-13-trixie-arm64-tarball/versions/1.11.2.1+8629.90a7d44/ocpn_draw_pi-1.11.2.1-debian-arm64-13-trixie-arm64.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/draw.html </info-url>
+  </plugin>
+  <plugin version="1">
+    <name>ObjSearch</name>
+    <version>v0.31.0-beta1</version>
+    <release>0</release>
+    <summary>Chart object search plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/objsearch_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
+    <description>Vector chart object search  plugin for OpenCPN
+</description>
+    <target>debian-arm64</target>
+    <target-version>12</target-version>
+    <target-arch>arm64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.31.0-beta1-debian-arm64-A64-12-tarball/versions/v0.31.0-beta1/ObjSearch-v0.31.0-beta1_debian-arm64-12-arm64.tar.gz</tarball-url>
+    <tarball-checksum>100a20aaa2bb25f7109d7b5bc3a0c439ac3afef2e1f8904e7c6e8766ab66b7dd</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> ShipDriver </name>
@@ -1914,24 +1914,6 @@ https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.
     <info-url> https://opencpn.org/OpenCPN/plugins/draw.html </info-url>
   </plugin>
   <plugin version="1">
-    <name>NSK</name>
-    <version>v0.4.0-beta1</version>
-    <release>0</release>
-    <summary>NMEA0183 to SignalK converter</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/nsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
-    <description>  NMEA0183 to SignalK converter
-</description>
-    <target>msvc-wx32</target>
-    <target-version>10</target-version>
-    <target-arch>x86</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.4.0-beta1-msvc-wx32-10-tarball/versions/v0.4.0-beta1/NSK-v0.4.0-beta1_msvc-wx32-10-x86.tar.gz</tarball-url>
-    <tarball-checksum>8da213ee6f11faca3efd1344319da637f6ae3ecb1342c66dd9e07add77e4fb2d</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> Windvane </name>
     <version> 1.0.28.0 </version>
     <release> 0 </release>
@@ -2012,24 +1994,6 @@ testplugin Plugin is used to test out the ODraw API and demonstrate how to use i
 https://dl.cloudsmith.io/public/opencpn/testplugin-beta/raw/names/testplugin_pi-1.0.371.0-darwin-wx32-arm64-x86_64-14.3.1-macos-tarball/versions/1.0.371.0+15970.e3d1193/testplugin_pi-1.0.371.0-darwin-wx32-arm64-x86_64-14.3.1-macos.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:opencpn_user_manual:plugins:safety:odraw1.6_pi </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>NSK</name>
-    <version>v0.4.0-beta1</version>
-    <release>0</release>
-    <summary>NMEA0183 to SignalK converter</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/nsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
-    <description>  NMEA0183 to SignalK converter
-</description>
-    <target>android-arm64</target>
-    <target-version>16</target-version>
-    <target-arch>arm64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.4.0-beta1-android-arm64-A64-16-tarball/versions/v0.4.0-beta1/NSK-v0.4.0-beta1_android-arm64-16-arm64.tar.gz</tarball-url>
-    <tarball-checksum>f9048c9166e870ec34e6c503c30d99008f78608a7b957211c19daa66ec7d7c0d</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> AutoTrackRaymarine </name>
@@ -2336,6 +2300,24 @@ https://dl.cloudsmith.io/public/opencpn/chartscale-prod/raw/names/chartscale_pi-
     <tarball-checksum>258b13da7146f77c0877268e8f6f7e1bf0bba9f7c78c178dc221a3c9d6cc3060</tarball-checksum>
   </plugin>
   <plugin version="1">
+    <name>ObjSearch</name>
+    <version>v0.31.0-beta1</version>
+    <release>0</release>
+    <summary>Chart object search plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/objsearch_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
+    <description>Vector chart object search  plugin for OpenCPN
+</description>
+    <target>android-arm64</target>
+    <target-version>16</target-version>
+    <target-arch>arm64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.31.0-beta1-android-arm64-A64-16-tarball/versions/v0.31.0-beta1/ObjSearch-v0.31.0-beta1_android-arm64-16-arm64.tar.gz</tarball-url>
+    <tarball-checksum>a898fb3998b088c7f41a75fb494545b0614800d8aa983a2c9800d7ed079867bf</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> S63 </name>
     <version> 1.17.1 </version>
     <release> 0 </release>
@@ -2438,6 +2420,24 @@ TwoCan Plugin, integrates OpenCPN with NMEA 2000 networks by converting NMEA 200
 https://dl.cloudsmith.io/public/steven-adler/twocanplugin-prod/raw/names/twocan_plugin_pi-1.9.1.0-flatpak-x86_64-18.08-flatpak-tarball/versions/V1.91/twocan_plugin_pi-1.9.1.0-x86_64_flatpak-18.08.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:developer_manual:plugins:beta_plugins:twocan_pi </info-url>
+  </plugin>
+  <plugin version="1">
+    <name>ObjSearch</name>
+    <version>v0.31.0-beta1</version>
+    <release>0</release>
+    <summary>Chart object search plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/objsearch_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
+    <description>Vector chart object search  plugin for OpenCPN
+</description>
+    <target>debian-x86_64</target>
+    <target-version>12</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.31.0-beta1-debian-x86_64-12-tarball/versions/v0.31.0-beta1/ObjSearch-v0.31.0-beta1_debian-x86_64-12-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>d996173dfca6614d84324ef7309832f1aea813d917ad6ef135052d79439167cd</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Celestial Navigation </name>
@@ -2828,24 +2828,6 @@ https://dl.cloudsmith.io/public/opencpn/windvane-beta/raw/names/windvane_pi-1.0.
     <info-url> https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:opencpn_user_manual:plugins:sailing:windvane </info-url>
   </plugin>
   <plugin version="1">
-    <name>ObjSearch</name>
-    <version>v0.30.0-beta1</version>
-    <release>0</release>
-    <summary>Chart object search plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/objsearch_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
-    <description>Vector chart object search  plugin for OpenCPN
-</description>
-    <target>flatpak-aarch64</target>
-    <target-version>25.08</target-version>
-    <target-arch>aarch64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.30.0-beta1-flatpak-aarch64-A64-25.08-tarball/versions/v0.30.0-beta1/ObjSearch-v0.30.0-beta1_flatpak-aarch64-25.08-aarch64.tar.gz</tarball-url>
-    <tarball-checksum>6d7216c9535596b1106f9b41e1b859048a7bd7be13782c3cccbda6c2951bebfe</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> Polar </name>
     <version> 1.2.31.0 </version>
     <release> 0 </release>
@@ -3111,6 +3093,24 @@ https://dl.cloudsmith.io/public/opencpn/tactics-prod/raw/names/tactics_pi-1.0.81
     <info-url> https://opencpn.org/OpenCPN/plugins/tactics.html </info-url>
   </plugin>
   <plugin version="1">
+    <name>ObjSearch</name>
+    <version>v0.31.0-beta1</version>
+    <release>0</release>
+    <summary>Chart object search plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/objsearch_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
+    <description>Vector chart object search  plugin for OpenCPN
+</description>
+    <target>darwin-wx32</target>
+    <target-version>10</target-version>
+    <target-arch>arm64;x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.31.0-beta1-darwin-wx32-universal-10-tarball/versions/v0.31.0-beta1/ObjSearch-v0.31.0-beta1_darwin-wx32-10-arm64-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>de27d5255f62c5c03b72d705ba39eb10539c07b0302df0b90b4d465a4e48025e</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> OCPN Draw </name>
     <version> 1.8.60.0 </version>
     <release> 0 </release>
@@ -3331,6 +3331,24 @@ https://dl.cloudsmith.io/public/opencpn/squiddio-prod/raw/names/squiddio_pi-1.3.
     <info-url> https://opencpn.org/OpenCPN/plugins/squiddio.html </info-url>
   </plugin>
   <plugin version="1">
+    <name>DashboardSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>DashboardSK plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/dashboardsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
+    <description>DashboardSK plugin for OpenCPN
+</description>
+    <target>flatpak-aarch64</target>
+    <target-version>25.08</target-version>
+    <target-arch>aarch64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.5.0-beta1-flatpak-aarch64-A64-25.08-tarball/versions/v0.5.0-beta1/DashboardSK-v0.5.0-beta1_flatpak-aarch64-25.08-aarch64.tar.gz</tarball-url>
+    <tarball-checksum>2417fa694e8035492138cf0932980534c54bf9f809adebb7ebdd0a0e2096f0cf</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> OCPN Draw </name>
     <version> 1.8.58.0 </version>
     <release> 0 </release>
@@ -3416,24 +3434,6 @@ https://dl.cloudsmith.io/public/opencpn/plots-prod/raw/names/plots_pi-2.3.13.0-d
     <info-url> https://opencpn.org/OpenCPN/plugins/sweepplot.html </info-url>
   </plugin>
   <plugin version="1">
-    <name>NSK</name>
-    <version>v0.4.0-beta1</version>
-    <release>0</release>
-    <summary>NMEA0183 to SignalK converter</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/nsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
-    <description>  NMEA0183 to SignalK converter
-</description>
-    <target>flatpak-x86_64</target>
-    <target-version>26.08</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.4.0-beta1-flatpak-x86_64-26.08-tarball/versions/v0.4.0-beta1/NSK-v0.4.0-beta1_flatpak-x86_64-26.08-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>5eaa0e7d28596683d195088fc82bd6db049619a38ddcbe3fc58de424d2168685</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> NmeaConverter_pi </name>
     <version> 1.4.15.0 </version>
     <release> 0 </release>
@@ -3474,24 +3474,6 @@ TwoCan Plugin, integrates OpenCPN with NMEA 2000 networks by converting NMEA 200
 https://dl.cloudsmith.io/public/steven-adler/twocanplugin-prod/raw/names/twocan_plugin_pi-1.9.1.0-ubuntu-x86_64-16.04-xenial-tarball/versions/V1.91/twocan_plugin_pi-1.9.1.0-ubuntu-x86_64-16.04-xenial.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:developer_manual:plugins:beta_plugins:twocan_pi </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>ObjSearch</name>
-    <version>v0.30.0-beta1</version>
-    <release>0</release>
-    <summary>Chart object search plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/objsearch_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
-    <description>Vector chart object search  plugin for OpenCPN
-</description>
-    <target>debian-armhf</target>
-    <target-version>12</target-version>
-    <target-arch>armhf</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.30.0-beta1-debian-armhf-A32-12-tarball/versions/v0.30.0-beta1/ObjSearch-v0.30.0-beta1_debian-armhf-12-armhf.tar.gz</tarball-url>
-    <tarball-checksum>5b3add498f6169a68e65b066c067588c235956fcd3fac6eacec564f4e1fabea6</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Raymarine autopilot </name>
@@ -3577,6 +3559,24 @@ OCPN_DRAW (OD) is a plugin that extends the capability of OCPN to include non-st
 https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.8.58.0-android-arm64-16-android-arm64-tarball/versions/1.8.58.0+7952.18b94d9/ocpn_draw_pi-1.8.58.0-android-arm64-16-android-arm64.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/draw.html </info-url>
+  </plugin>
+  <plugin version="1">
+    <name>DashboardSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>DashboardSK plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/dashboardsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
+    <description>DashboardSK plugin for OpenCPN
+</description>
+    <target>debian-armhf</target>
+    <target-version>13</target-version>
+    <target-arch>armhf</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.5.0-beta1-debian-armhf-A32-13-tarball/versions/v0.5.0-beta1/DashboardSK-v0.5.0-beta1_debian-armhf-13-armhf.tar.gz</tarball-url>
+    <tarball-checksum>44fc772f6bcb3f498fc1588c6d74bea79f115ec09823b19bdfdb8db26bfd9277</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Radar </name>
@@ -3890,24 +3890,6 @@ OCPN_DRAW (OD) is a plugin that extends the capability of OCPN to include non-st
 https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.8.63.0-debian-x86_64-11-bullseye-tarball/versions/1.8.63.0+8189.6d80cb1/ocpn_draw_pi-1.8.63.0-debian-x86_64-11-bullseye.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/draw.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>NSK</name>
-    <version>v0.4.0-beta1</version>
-    <release>0</release>
-    <summary>NMEA0183 to SignalK converter</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/nsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
-    <description>  NMEA0183 to SignalK converter
-</description>
-    <target>debian-arm64</target>
-    <target-version>12</target-version>
-    <target-arch>arm64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.4.0-beta1-debian-arm64-A64-12-tarball/versions/v0.4.0-beta1/NSK-v0.4.0-beta1_debian-arm64-12-arm64.tar.gz</tarball-url>
-    <tarball-checksum>05e76b7fd20e87f3e058b476d1e4040ef861674f418f4a57023109a14bed91ec</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> S63 </name>
@@ -4267,6 +4249,24 @@ Radar PlugIn for OpenCPN Shows AIS targets in a radar style view.
 https://dl.cloudsmith.io/public/opencpn/aisradar-beta/raw/names/aisradar_pi-1.4.11.10-android-arm64-16-android-arm64-tarball/versions/1.4.11.10+292.a3dc58d/aisradar_pi-1.4.11.10-android-arm64-16-android-arm64.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/aisradarview.html </info-url>
+  </plugin>
+  <plugin version="1">
+    <name>NSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>NMEA0183 and NMEA2000 to SignalK converter</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/nsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
+    <description>  NMEA0183 and NMEA2000 to SignalK converter
+</description>
+    <target>flatpak-aarch64</target>
+    <target-version>26.08</target-version>
+    <target-arch>aarch64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.5.0-beta1-flatpak-aarch64-A64-26.08-tarball/versions/v0.5.0-beta1/NSK-v0.5.0-beta1_flatpak-aarch64-26.08-aarch64.tar.gz</tarball-url>
+    <tarball-checksum>309f9f7e42d35bdbeefd5a29b8805e781222f20154f4311a906bdd5ad6b04326</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> EarthExplorer </name>
@@ -4721,24 +4721,6 @@ https://dl.cloudsmith.io/public/opencpn/windvane-beta/raw/names/windvane_pi-1.0.
     <info-url> https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:opencpn_user_manual:plugins:sailing:windvane </info-url>
   </plugin>
   <plugin version="1">
-    <name>NSK</name>
-    <version>v0.4.0-beta1</version>
-    <release>0</release>
-    <summary>NMEA0183 to SignalK converter</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/nsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
-    <description>  NMEA0183 to SignalK converter
-</description>
-    <target>debian-armhf</target>
-    <target-version>12</target-version>
-    <target-arch>armhf</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.4.0-beta1-debian-armhf-A32-12-tarball/versions/v0.4.0-beta1/NSK-v0.4.0-beta1_debian-armhf-12-armhf.tar.gz</tarball-url>
-    <tarball-checksum>c66dc3a11fb216b55ba703429238abd245531be3f3012f1be563a81a9d0d2ac7</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> Plots </name>
     <version> 2.3.13.0 </version>
     <release> 0 </release>
@@ -4759,24 +4741,6 @@ Sailing Performance: Plot speed and course over ground to make the result of sma
 https://dl.cloudsmith.io/public/opencpn/plots-prod/raw/names/plots_pi-2.3.13.0-debian-armhf-10-buster-armhf-tarball/versions/v2.3.13.0/plots_pi-2.3.13.0-debian-armhf-10-buster-armhf.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/sweepplot.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>DashboardSK</name>
-    <version>v0.4.0-beta4</version>
-    <release>0</release>
-    <summary>DashboardSK plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/dashboardsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
-    <description>DashboardSK plugin for OpenCPN
-</description>
-    <target>android-arm64</target>
-    <target-version>16</target-version>
-    <target-arch>arm64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.4.0-beta4-android-arm64-A64-16-tarball/versions/v0.4.0-beta4/DashboardSK-v0.4.0-beta4_android-arm64-16-arm64.tar.gz</tarball-url>
-    <tarball-checksum>12814bac660dd7d4afbc8e6f7cd0a87933aa8c6f021b26452d78749bb08cc698</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Tactics </name>
@@ -4933,24 +4897,6 @@ https://dl.cloudsmith.io/public/opencpn/chartscale-prod/raw/names/chartscale_pi-
     <info-url> https://opencpn.org/OpenCPN/plugins/chartscale.html </info-url>
   </plugin>
   <plugin version="1">
-    <name>ObjSearch</name>
-    <version>v0.30.0-beta1</version>
-    <release>0</release>
-    <summary>Chart object search plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/objsearch_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
-    <description>Vector chart object search  plugin for OpenCPN
-</description>
-    <target>android-armhf</target>
-    <target-version>16</target-version>
-    <target-arch>armhf</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.30.0-beta1-android-armhf-A32-16-tarball/versions/v0.30.0-beta1/ObjSearch-v0.30.0-beta1_android-armhf-16-armhf.tar.gz</tarball-url>
-    <tarball-checksum>b439d0b372d9705a954e328ca62c31c22e093f8cdeca00255806b763b2fe89a0</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> Testplugin </name>
     <version> 1.0.377.0 </version>
     <release> 0 </release>
@@ -5059,6 +5005,24 @@ Automatically controls external command-line tools for software radio, options f
 https://dl.cloudsmith.io/public/opencpn/rtlsdr-prod/raw/names/rtlsdr_pi-1.4.8.0-debian-armhf-10-buster-armhf-tarball/versions/v1.4.8.0/rtlsdr_pi-1.4.8.0-debian-armhf-10-buster-armhf.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/rtlsdr.html </info-url>
+  </plugin>
+  <plugin version="1">
+    <name>NSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>NMEA0183 and NMEA2000 to SignalK converter</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/nsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
+    <description>  NMEA0183 and NMEA2000 to SignalK converter
+</description>
+    <target>msvc-wx32</target>
+    <target-version>10</target-version>
+    <target-arch>x86</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.5.0-beta1-msvc-wx32-10-tarball/versions/v0.5.0-beta1/NSK-v0.5.0-beta1_msvc-wx32-10-x86.tar.gz</tarball-url>
+    <tarball-checksum>3535585aca10e8bf4ee3e640639eba640d952a5c465c2abfadae9023bd1bc4d7</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> NmeaConverter_pi </name>
@@ -5488,6 +5452,24 @@ https://dl.cloudsmith.io/public/opencpn/weather-routing-prod/raw/names/weather_r
     <info-url> https://opencpn.org/OpenCPN/plugins/weatherroute.html </info-url>
   </plugin>
   <plugin version="1">
+    <name>NSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>NMEA0183 and NMEA2000 to SignalK converter</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/nsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
+    <description>  NMEA0183 and NMEA2000 to SignalK converter
+</description>
+    <target>debian-arm64</target>
+    <target-version>13</target-version>
+    <target-arch>arm64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.5.0-beta1-debian-arm64-A64-13-tarball/versions/v0.5.0-beta1/NSK-v0.5.0-beta1_debian-arm64-13-arm64.tar.gz</tarball-url>
+    <tarball-checksum>c9d0f48f51d605bd2869148a271a6b0f919f6d99971836244e78259e25db4548</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> EarthExplorer </name>
     <version> v1.0.0 </version>
     <release>  </release>
@@ -5837,24 +5819,6 @@ OCPN_DRAW (OD) is a plugin that extends the capability of OCPN to include non-st
 https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.8.58.0-flatpak-aarch64-24.08-flatpak-tarball/versions/1.8.58.0+7955.18b94d9/ocpn_draw_pi-1.8.58.0-aarch64_flatpak-24.08.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/draw.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>DashboardSK</name>
-    <version>v0.4.0-beta4</version>
-    <release>0</release>
-    <summary>DashboardSK plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/dashboardsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
-    <description>DashboardSK plugin for OpenCPN
-</description>
-    <target>flatpak-aarch64</target>
-    <target-version>26.08</target-version>
-    <target-arch>aarch64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.4.0-beta4-flatpak-aarch64-A64-26.08-tarball/versions/v0.4.0-beta4/DashboardSK-v0.4.0-beta4_flatpak-aarch64-26.08-aarch64.tar.gz</tarball-url>
-    <tarball-checksum>58cae7d1ddcba4f69b1844a02894d27fb8261594cca89bf4f92087fd12a40a14</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Celestial Navigation </name>
@@ -6236,24 +6200,6 @@ OpenCPN.
     <tarball-url> https://dl.cloudsmith.io/public/david-register/ocpn-plugins-unstable/raw/names/s63-flatpak-x86_64-18.08-tarball/versions/1.17.1.0.bcaad82/s63_pi-1.17.1-0_flatpak-x86_64-18.08.tar.gz </tarball-url>
   </plugin>
   <plugin version="1">
-    <name>DashboardSK</name>
-    <version>v0.4.0-beta4</version>
-    <release>0</release>
-    <summary>DashboardSK plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/dashboardsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
-    <description>DashboardSK plugin for OpenCPN
-</description>
-    <target>debian-arm64</target>
-    <target-version>12</target-version>
-    <target-arch>arm64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.4.0-beta4-debian-arm64-A64-12-tarball/versions/v0.4.0-beta4/DashboardSK-v0.4.0-beta4_debian-arm64-12-arm64.tar.gz</tarball-url>
-    <tarball-checksum>eeb2c734cc7e39abf34de798a079507fa5d62699cd8ed66276218a955ea2f827</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> Autopilot Route </name>
     <version> 0.4.31.0 </version>
     <release> 0 </release>
@@ -6293,6 +6239,24 @@ OpenCPN.
     <target-arch>x86_64</target-arch>
     <tarball-url> https://dl.cloudsmith.io/public/opencpn/otcurrent-prod/raw/names/otcurrent-v4.3.0-debian-x86_64-11-tarball/versions/v4.3.0/otcurrent-v4.3.0_debian-x86_64-11-x86_64.tar.gz </tarball-url>
     <tarball-checksum> 2ccdaf3f07194318ffbc6b6db08b76520148b17ff17349cceea4bfc5122b715f </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name>DashboardSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>DashboardSK plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/dashboardsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
+    <description>DashboardSK plugin for OpenCPN
+</description>
+    <target>flatpak-x86_64</target>
+    <target-version>25.08</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.5.0-beta1-flatpak-x86_64-25.08-tarball/versions/v0.5.0-beta1/DashboardSK-v0.5.0-beta1_flatpak-x86_64-25.08-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>63577d68ca42ed6377c06bc042b668cccf3b257d1bfea534900fac96f73b1970</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> OCPN Draw </name>
@@ -6446,24 +6410,6 @@ https://dl.cloudsmith.io/public/opencpn/dashboardtactics-beta/raw/names/dashboar
     <info-url> https://opencpn.org/OpenCPN/plugins/dashboardtactics.html </info-url>
   </plugin>
   <plugin version="1">
-    <name>NSK</name>
-    <version>v0.4.0-beta1</version>
-    <release>0</release>
-    <summary>NMEA0183 to SignalK converter</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/nsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
-    <description>  NMEA0183 to SignalK converter
-</description>
-    <target>msvc-64</target>
-    <target-version>10</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.4.0-beta1-msvc-64-10-tarball/versions/v0.4.0-beta1/NSK-v0.4.0-beta1_msvc-64-10-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>6e4f3bf0110c01c654169cbe6443e49e40acadf797351743b1c29ca17e1a1f0d</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> Calculator </name>
     <version> 3.0.0+192.v3.0.0 </version>
     <release>  </release>
@@ -6480,24 +6426,6 @@ https://dl.cloudsmith.io/public/opencpn/dashboardtactics-beta/raw/names/dashboar
     <target-arch>x86_64</target-arch>
     <tarball-url> https://dl.cloudsmith.io/public/opencpn/calculator-prod/raw/names/Calculator-v3.0.0-ubuntu-16.04-tarball/versions/3.0.0+192.v3.0.0/Calculator-v3.0.0_ubuntu-16.04-x86_64.tar.gz </tarball-url>
     <tarball-checksum> 81a2523239c3d41ad269a33dd4ff1f0e97f53886cee5f144c94ca40747c91ebe </tarball-checksum>
-  </plugin>
-  <plugin version="1">
-    <name>ObjSearch</name>
-    <version>v0.30.0-beta1</version>
-    <release>0</release>
-    <summary>Chart object search plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/objsearch_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
-    <description>Vector chart object search  plugin for OpenCPN
-</description>
-    <target>android-arm64</target>
-    <target-version>16</target-version>
-    <target-arch>arm64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.30.0-beta1-android-arm64-A64-16-tarball/versions/v0.30.0-beta1/ObjSearch-v0.30.0-beta1_android-arm64-16-arm64.tar.gz</tarball-url>
-    <tarball-checksum>f4d972a548ae62497da2e6752f8c53d1cbaa06847ec873f7239ad4b121284a81</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> FindIt </name>
@@ -6586,24 +6514,6 @@ Route tracking and remote control for Evolution pilots
 https://dl.cloudsmith.io/public/opencpn/autotrackraymarine-prod/raw/names/AutoTrackRaymarine_pi-1.18.36.0-flatpak-aarch64-24.08-flatpak-arm64-tarball/versions/v1.18.36.0/AutoTrackRaymarine_pi-1.18.36.0-aarch64_flatpak-24.08.tar.gz
 </tarball-url>
     <info-url> https://opencpn-manuals.github.io/main/autotrackraymarine/index.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>ObjSearch</name>
-    <version>v0.30.0-beta1</version>
-    <release>0</release>
-    <summary>Chart object search plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/objsearch_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
-    <description>Vector chart object search  plugin for OpenCPN
-</description>
-    <target>flatpak-x86_64</target>
-    <target-version>26.08</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.30.0-beta1-flatpak-x86_64-26.08-tarball/versions/v0.30.0-beta1/ObjSearch-v0.30.0-beta1_flatpak-x86_64-26.08-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>e995224d6b869aeb47cefae6165da991887752f553b559bdff234d70847f27e8</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> rtlsdr </name>
@@ -6780,6 +6690,42 @@ https://dl.cloudsmith.io/public/opencpn/celestial-navigation-beta/raw/names/cele
     <info-url> https://opencpn.org/OpenCPN/plugins/celestialnav.html </info-url>
   </plugin>
   <plugin version="1">
+    <name>NSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>NMEA0183 and NMEA2000 to SignalK converter</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/nsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
+    <description>  NMEA0183 and NMEA2000 to SignalK converter
+</description>
+    <target>debian-x86_64</target>
+    <target-version>13</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.5.0-beta1-debian-x86_64-13-tarball/versions/v0.5.0-beta1/NSK-v0.5.0-beta1_debian-x86_64-13-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>e28bfd926cb6c3b3b9273f0ab0a029ff1293f4f844f41db5d2313953ebc817f9</tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name>DashboardSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>DashboardSK plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/dashboardsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
+    <description>DashboardSK plugin for OpenCPN
+</description>
+    <target>debian-x86_64</target>
+    <target-version>12</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.5.0-beta1-debian-x86_64-12-tarball/versions/v0.5.0-beta1/DashboardSK-v0.5.0-beta1_debian-x86_64-12-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>fff7c64bb163e51586f51dabc3a36b591b390a872b2799f15da38a5c0f95bd55</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> Polar </name>
     <version> 1.2.31.0 </version>
     <release> 0 </release>
@@ -6824,6 +6770,24 @@ https://dl.cloudsmith.io/public/opencpn/squiddio-prod/raw/names/squiddio_pi-1.3.
     <info-url> https://opencpn.org/OpenCPN/plugins/squiddio.html </info-url>
   </plugin>
   <plugin version="1">
+    <name>NSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>NMEA0183 and NMEA2000 to SignalK converter</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/nsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
+    <description>  NMEA0183 and NMEA2000 to SignalK converter
+</description>
+    <target>darwin-wx32</target>
+    <target-version>10</target-version>
+    <target-arch>arm64;x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.5.0-beta1-darwin-wx32-universal-10-tarball/versions/v0.5.0-beta1/NSK-v0.5.0-beta1_darwin-wx32-10-arm64-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>ac51aa75e0bfd6e139a2b19b0ef529ae12a22a6be882c1b867325da4c8058747</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> AIS Radar view </name>
     <version> 1.4.11.5 </version>
     <release> 5 </release>
@@ -6844,24 +6808,6 @@ Radar PlugIn for OpenCPN Shows AIS targets in a radar style view.
 https://dl.cloudsmith.io/public/opencpn/aisradar-prod/raw/names/aisradar_pi-1.4.11.5-debian-arm64-10-buster-arm64-tarball/versions/v1.4.11.5/aisradar_pi-1.4.11.5-debian-arm64-10-buster-arm64.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/aisradarview.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>NSK</name>
-    <version>v0.4.0-beta1</version>
-    <release>0</release>
-    <summary>NMEA0183 to SignalK converter</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/nsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
-    <description>  NMEA0183 to SignalK converter
-</description>
-    <target>debian-x86_64</target>
-    <target-version>12</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.4.0-beta1-debian-x86_64-12-tarball/versions/v0.4.0-beta1/NSK-v0.4.0-beta1_debian-x86_64-12-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>b18026b54fc1d8644636f24bf477bb67bea9e586f8d0aa24db67141005dbe1b1</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> pypilot </name>
@@ -6965,6 +6911,24 @@ easier future predictions.
     <target-arch>armhf</target-arch>
     <tarball-url> https://dl.cloudsmith.io/public/opencpn/tidefinder-beta/raw/names/TideFinder-1.4-raspbian-9.13-tarball/versions/1.4.3+1311.v1.4.3-beta/TideFinder-1.4.3+1311.v1.4.3-beta_raspbian-9.13-armhf.tar.gz </tarball-url>
     <tarball-checksum> f06922fc8155c3e8ff7a2ef7216f3cf0db59d769ef8174714ae7ed27ceb52cf5 </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name>NSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>NMEA0183 and NMEA2000 to SignalK converter</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/nsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
+    <description>  NMEA0183 and NMEA2000 to SignalK converter
+</description>
+    <target>debian-arm64</target>
+    <target-version>12</target-version>
+    <target-arch>arm64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.5.0-beta1-debian-arm64-A64-12-tarball/versions/v0.5.0-beta1/NSK-v0.5.0-beta1_debian-arm64-12-arm64.tar.gz</tarball-url>
+    <tarball-checksum>6332aec5b378886685f4e18cad12b1204e7e455db6f7811411c652d0aae9328b</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> FindIt </name>
@@ -7310,6 +7274,24 @@ oernc plugins. It thus obsoletes these two plugins.
     <tarball-checksum> de3e38bbe2f4a6420410c2a017fe647b240374ef0b1419f8df0e3797cf57aa3b </tarball-checksum>
   </plugin>
   <plugin version="1">
+    <name>ObjSearch</name>
+    <version>v0.31.0-beta1</version>
+    <release>0</release>
+    <summary>Chart object search plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/objsearch_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
+    <description>Vector chart object search  plugin for OpenCPN
+</description>
+    <target>flatpak-x86_64</target>
+    <target-version>26.08</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.31.0-beta1-flatpak-x86_64-26.08-tarball/versions/v0.31.0-beta1/ObjSearch-v0.31.0-beta1_flatpak-x86_64-26.08-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>21954db4ce470f37de9d743597d511bfa597fb232d38388c948a0732ac4f7be1</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> OCPN Draw </name>
     <version> 1.10.0.0 </version>
     <release> 0 </release>
@@ -7393,6 +7375,24 @@ be imported into OpenCPN to assist in performing searches.
     <target-arch>armhf</target-arch>
     <tarball-url> https://dl.cloudsmith.io/public/opencpn/sar-prod/raw/names/sar-v4.0.0-android-armhf-A32-16-tarball/versions/v4.0.0/sar-v4.0.0_android-armhf-16-armhf.tar.gz </tarball-url>
     <tarball-checksum> 5e4ad34198dd1825bf98e03b831819c1b91524cdd42c14e5c77ab8d8a79e0464 </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name>DashboardSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>DashboardSK plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/dashboardsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
+    <description>DashboardSK plugin for OpenCPN
+</description>
+    <target>darwin-wx32</target>
+    <target-version>10</target-version>
+    <target-arch>arm64;x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.5.0-beta1-darwin-wx32-universal-10-tarball/versions/v0.5.0-beta1/DashboardSK-v0.5.0-beta1_darwin-wx32-10-arm64-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>e115f52a162bf8bf9be93ce24504df611ae317404311945439e35ceb79b15583</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Climatology </name>
@@ -7659,6 +7659,24 @@ https://dl.cloudsmith.io/public/opencpn/findit-beta/raw/names/findit_pi-1.3.56.8
     <info-url> https://opencpn.org/OpenCPN/plugins/findit.html </info-url>
   </plugin>
   <plugin version="1">
+    <name>DashboardSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>DashboardSK plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/dashboardsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
+    <description>DashboardSK plugin for OpenCPN
+</description>
+    <target>msvc-wx32</target>
+    <target-version>10</target-version>
+    <target-arch>x86</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.5.0-beta1-msvc-wx32-10-tarball/versions/v0.5.0-beta1/DashboardSK-v0.5.0-beta1_msvc-wx32-10-x86.tar.gz</tarball-url>
+    <tarball-checksum>db3f11a7eb0f95a9b49f877e69bbf60fc0f4c46701ad57daae8f3405afa30734</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> NavicoAutopilot </name>
     <version> v0.1.5-beta </version>
     <release> 0 </release>
@@ -7785,6 +7803,24 @@ NmeaConverter is a plugin where you can manipulate or add new nmea sentences. It
 https://dl.cloudsmith.io/public/opencpn/nmeaconverter-prod/raw/names/nmeaconverter_pi-1.4.15.0-debian-armhf-10-buster-armhf-tarball/versions/v1.4.15.0/nmeaconverter_pi-1.4.15.0-debian-armhf-10-buster-armhf.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/nmeaconvert.html </info-url>
+  </plugin>
+  <plugin version="1">
+    <name>ObjSearch</name>
+    <version>v0.31.0-beta1</version>
+    <release>0</release>
+    <summary>Chart object search plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/objsearch_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
+    <description>Vector chart object search  plugin for OpenCPN
+</description>
+    <target>flatpak-aarch64</target>
+    <target-version>25.08</target-version>
+    <target-arch>aarch64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.31.0-beta1-flatpak-aarch64-A64-25.08-tarball/versions/v0.31.0-beta1/ObjSearch-v0.31.0-beta1_flatpak-aarch64-25.08-aarch64.tar.gz</tarball-url>
+    <tarball-checksum>a75b3d70a75844933cad0fffcec782a0a54363130dca89c9fbf8da86e3d95606</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> WeatherRouting </name>
@@ -8596,24 +8632,6 @@ https://dl.cloudsmith.io/public/opencpn/tactics-prod/raw/names/tactics_pi-1.0.81
     <info-url> https://opencpn.org/OpenCPN/plugins/tactics.html </info-url>
   </plugin>
   <plugin version="1">
-    <name>ObjSearch</name>
-    <version>v0.30.0-beta1</version>
-    <release>0</release>
-    <summary>Chart object search plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/objsearch_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
-    <description>Vector chart object search  plugin for OpenCPN
-</description>
-    <target>flatpak-x86_64</target>
-    <target-version>25.08</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.30.0-beta1-flatpak-x86_64-25.08-tarball/versions/v0.30.0-beta1/ObjSearch-v0.30.0-beta1_flatpak-x86_64-25.08-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>15d1388ac06815aa2e35b6f792cc56aba9ca63145a7da82dae410283bcfdbe77</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> S63 </name>
     <version> 1.17.1 </version>
     <release> 0 </release>
@@ -8827,24 +8845,6 @@ https://dl.cloudsmith.io/public/opencpn/tactics-prod/raw/names/tactics_pi-1.0.81
     <info-url> https://opencpn.org/OpenCPN/plugins/tactics.html </info-url>
   </plugin>
   <plugin version="1">
-    <name>DashboardSK</name>
-    <version>v0.4.0-beta4</version>
-    <release>0</release>
-    <summary>DashboardSK plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/dashboardsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
-    <description>DashboardSK plugin for OpenCPN
-</description>
-    <target>msvc-wx32</target>
-    <target-version>10</target-version>
-    <target-arch>x86</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.4.0-beta4-msvc-wx32-10-tarball/versions/v0.4.0-beta4/DashboardSK-v0.4.0-beta4_msvc-wx32-10-x86.tar.gz</tarball-url>
-    <tarball-checksum>de76cf8118c1fb428d2f5f3142c2d99832f7b7ea70f1a0fe8e3a8df9c36b78d9</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> rtlsdr </name>
     <version> 1.4.8.0 </version>
     <release> 0 </release>
@@ -8865,42 +8865,6 @@ Automatically controls external command-line tools for software radio, options f
 https://dl.cloudsmith.io/public/opencpn/rtlsdr-prod/raw/names/rtlsdr_pi-1.4.8.0-ubuntu-armhf-18.04-buster-armhf-tarball/versions/v1.4.8.0/rtlsdr_pi-1.4.8.0-ubuntu-armhf-18.04-buster-armhf.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/rtlsdr.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>DashboardSK</name>
-    <version>v0.4.0-beta4</version>
-    <release>0</release>
-    <summary>DashboardSK plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/dashboardsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
-    <description>DashboardSK plugin for OpenCPN
-</description>
-    <target>debian-arm64</target>
-    <target-version>13</target-version>
-    <target-arch>arm64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.4.0-beta4-debian-arm64-A64-13-tarball/versions/v0.4.0-beta4/DashboardSK-v0.4.0-beta4_debian-arm64-13-arm64.tar.gz</tarball-url>
-    <tarball-checksum>c1d5e3d47870a1a8a19b0bc753db2c692f17bccb8ed620ef7e400cdcd0276c6e</tarball-checksum>
-  </plugin>
-  <plugin version="1">
-    <name>DashboardSK</name>
-    <version>v0.4.0-beta4</version>
-    <release>0</release>
-    <summary>DashboardSK plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/dashboardsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
-    <description>DashboardSK plugin for OpenCPN
-</description>
-    <target>debian-armhf</target>
-    <target-version>12</target-version>
-    <target-arch>armhf</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.4.0-beta4-debian-armhf-A32-12-tarball/versions/v0.4.0-beta4/DashboardSK-v0.4.0-beta4_debian-armhf-12-armhf.tar.gz</tarball-url>
-    <tarball-checksum>d40e640a1752a530346bcb5f22e16ae96dc7de206870d44625c41066338731eb</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> frcurrents </name>
@@ -9299,24 +9263,6 @@ https://dl.cloudsmith.io/public/opencpn/weather-routing-prod/raw/names/weather_r
     <info-url> https://opencpn.org/OpenCPN/plugins/weatherroute.html </info-url>
   </plugin>
   <plugin version="1">
-    <name>NSK</name>
-    <version>v0.4.0-beta1</version>
-    <release>0</release>
-    <summary>NMEA0183 to SignalK converter</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/nsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
-    <description>  NMEA0183 to SignalK converter
-</description>
-    <target>flatpak-aarch64</target>
-    <target-version>25.08</target-version>
-    <target-arch>aarch64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.4.0-beta1-flatpak-aarch64-A64-25.08-tarball/versions/v0.4.0-beta1/NSK-v0.4.0-beta1_flatpak-aarch64-25.08-aarch64.tar.gz</tarball-url>
-    <tarball-checksum>62c0b8c0f109f7ec92607011ed1cfc623db8f5d14c6fd4d4d6eafd8af1eca616</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> AutoTrackRaymarine </name>
     <version> 1.18.36.0 </version>
     <release> 0 </release>
@@ -9337,6 +9283,24 @@ Route tracking and remote control for Evolution pilots
 https://dl.cloudsmith.io/public/opencpn/autotrackraymarine-prod/raw/names/AutoTrackRaymarine_pi-1.18.36.0-flatpak-aarch64-22.08-flatpak-arm64-tarball/versions/v1.18.36.0/AutoTrackRaymarine_pi-1.18.36.0-aarch64_flatpak-22.08.tar.gz
 </tarball-url>
     <info-url> https://opencpn-manuals.github.io/main/autotrackraymarine/index.html </info-url>
+  </plugin>
+  <plugin version="1">
+    <name>DashboardSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>DashboardSK plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/dashboardsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
+    <description>DashboardSK plugin for OpenCPN
+</description>
+    <target>msvc-64</target>
+    <target-version>10</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.5.0-beta1-msvc-64-10-tarball/versions/v0.5.0-beta1/DashboardSK-v0.5.0-beta1_msvc-64-10-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>c7a63b94e598df71ef84717ffc85f4013d1f53dd73ed16860f1e707983c3572e</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> squiddio </name>
@@ -9401,24 +9365,6 @@ Nautical almanac: sun, moon, planets and navigational stars. Compute position fi
 https://dl.cloudsmith.io/public/opencpn/celestial-navigation-beta/raw/names/celestial_navigation_pi-2.4.53.0-flatpak-x86_64-22.08-flatpak-tarball/versions/v2.4.53.0/celestial_navigation_pi-2.4.53.0-x86_64_flatpak-22.08.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/celestialnav.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>ObjSearch</name>
-    <version>v0.30.0-beta1</version>
-    <release>0</release>
-    <summary>Chart object search plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/objsearch_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
-    <description>Vector chart object search  plugin for OpenCPN
-</description>
-    <target>darwin-wx32</target>
-    <target-version>10</target-version>
-    <target-arch>arm64;x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.30.0-beta1-darwin-wx32-universal-10-tarball/versions/v0.30.0-beta1/ObjSearch-v0.30.0-beta1_darwin-wx32-10-arm64-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>747e90d20e274c5856f245f2ecc2a882baef99e971394626517c3174f6db2c13</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> rtlsdr </name>
@@ -9633,24 +9579,6 @@ https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.
     <tarball-checksum> 803bc52448f9a8e56fb328b74c4528d7e58246f86a3a0d20e29c1d0b746a2acc </tarball-checksum>
   </plugin>
   <plugin version="1">
-    <name>ObjSearch</name>
-    <version>v0.30.0-beta1</version>
-    <release>0</release>
-    <summary>Chart object search plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/objsearch_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
-    <description>Vector chart object search  plugin for OpenCPN
-</description>
-    <target>debian-x86_64</target>
-    <target-version>13</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.30.0-beta1-debian-x86_64-13-tarball/versions/v0.30.0-beta1/ObjSearch-v0.30.0-beta1_debian-x86_64-13-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>6fe24274fe9b9fc7df1e02ccd78aa5c1242f8e1bcfc1f6d5b7689dd64a31d847</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> Windvane </name>
     <version> 1.0.28.0 </version>
     <release> 0 </release>
@@ -9716,6 +9644,24 @@ button press sends one command.
     <target-arch>x86_64</target-arch>
     <tarball-url> https://github.com/xanderburchartz/navico_autopilot_pi/releases/download/v0.1.5-beta/NavicoAutopilot-v0.1.5-beta_flatpak-x86_64-25.08-x86_64.tar.gz </tarball-url>
     <tarball-checksum> 178ace960066e5f9250dcdb8cf1646b756aff85350f5afdf65f549c5bad9b329 </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name>DashboardSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>DashboardSK plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/dashboardsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
+    <description>DashboardSK plugin for OpenCPN
+</description>
+    <target>debian-arm64</target>
+    <target-version>13</target-version>
+    <target-arch>arm64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.5.0-beta1-debian-arm64-A64-13-tarball/versions/v0.5.0-beta1/DashboardSK-v0.5.0-beta1_debian-arm64-13-arm64.tar.gz</tarball-url>
+    <tarball-checksum>92fb8e4889932dcd91c1fd4d7a58a7b867d837852f02e12b57ee4c0ee5be6d97</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Calculator </name>
@@ -10125,24 +10071,6 @@ https://dl.cloudsmith.io/public/opencpn/chartscale-prod/raw/names/chartscale_pi-
     <info-url> https://opencpn.org/OpenCPN/plugins/chartscale.html </info-url>
   </plugin>
   <plugin version="1">
-    <name>NSK</name>
-    <version>v0.4.0-beta1</version>
-    <release>0</release>
-    <summary>NMEA0183 to SignalK converter</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/nsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
-    <description>  NMEA0183 to SignalK converter
-</description>
-    <target>android-armhf</target>
-    <target-version>16</target-version>
-    <target-arch>armhf</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.4.0-beta1-android-armhf-A32-16-tarball/versions/v0.4.0-beta1/NSK-v0.4.0-beta1_android-armhf-16-armhf.tar.gz</tarball-url>
-    <tarball-checksum>407952d9c6d21f2f03a1af1011f517055ebb09d21f154397b807d8c6c680f916</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> StatusBar </name>
     <version> 1.1.12.0 </version>
     <release> 0 </release>
@@ -10472,24 +10400,6 @@ https://dl.cloudsmith.io/public/steven-adler/engineplugin-prod/raw/names/engine_
     <info-url> https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:developer_manual:plugins:beta_plugins:engine-dash </info-url>
   </plugin>
   <plugin version="1">
-    <name>NSK</name>
-    <version>v0.4.0-beta1</version>
-    <release>0</release>
-    <summary>NMEA0183 to SignalK converter</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/nsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
-    <description>  NMEA0183 to SignalK converter
-</description>
-    <target>flatpak-x86_64</target>
-    <target-version>25.08</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.4.0-beta1-flatpak-x86_64-25.08-tarball/versions/v0.4.0-beta1/NSK-v0.4.0-beta1_flatpak-x86_64-25.08-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>a86569a6dcd9cebd30bf1fdfe8ac4799e4083733cf463c8aabc9d8b050d37c45</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> Radar </name>
     <version> v5.7.2-beta </version>
     <release> 0 </release>
@@ -10535,24 +10445,6 @@ Windvane Autopilot is designed to use the wind instruments and autopilot on boar
 https://dl.cloudsmith.io/public/opencpn/windvane-beta/raw/names/windvane_pi-1.0.28.0-debian-arm64-11-bullseye-arm64-tarball/versions/1.0.28.0+1627.a49c24b/windvane_pi-1.0.28.0-debian-arm64-11-bullseye-arm64.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:opencpn_user_manual:plugins:sailing:windvane </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>DashboardSK</name>
-    <version>v0.4.0-beta4</version>
-    <release>0</release>
-    <summary>DashboardSK plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/dashboardsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
-    <description>DashboardSK plugin for OpenCPN
-</description>
-    <target>msvc-64</target>
-    <target-version>10</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.4.0-beta4-msvc-64-10-tarball/versions/v0.4.0-beta4/DashboardSK-v0.4.0-beta4_msvc-64-10-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>89506aa9f78ec8f3f2ef62df1c6335cdc64df2a66d0b37cf345e290daad9f113</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> OCPN Draw </name>
@@ -10911,24 +10803,6 @@ button press sends one command.
     <tarball-checksum> 3d830331d191e09f4de544193c532617f1afe5666daf6d322ec594331c64950e </tarball-checksum>
   </plugin>
   <plugin version="1">
-    <name>ObjSearch</name>
-    <version>v0.30.0-beta1</version>
-    <release>0</release>
-    <summary>Chart object search plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/objsearch_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
-    <description>Vector chart object search  plugin for OpenCPN
-</description>
-    <target>debian-armhf</target>
-    <target-version>13</target-version>
-    <target-arch>armhf</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.30.0-beta1-debian-armhf-A32-13-tarball/versions/v0.30.0-beta1/ObjSearch-v0.30.0-beta1_debian-armhf-13-armhf.tar.gz</tarball-url>
-    <tarball-checksum>681d85ee206f2086375940bfe5eeae025abfd55f057a719027fdc5d9cc4be13d</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> Raymarine autopilot </name>
     <version> 1.0.40.0 </version>
     <release> 0 </release>
@@ -10996,6 +10870,24 @@ such as dual radar range and Doppler.
     <target-arch>x86</target-arch>
     <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.2-beta-msvc-wx32-10-tarball/versions/v5.7.2-beta/Radar-v5.7.2-beta_msvc-wx32-10-x86.tar.gz </tarball-url>
     <tarball-checksum> 07034bcd3747be394b993715a74327b1e5e1d425498c9beaf6cd54521978f1be </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name>NSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>NMEA0183 and NMEA2000 to SignalK converter</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/nsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
+    <description>  NMEA0183 and NMEA2000 to SignalK converter
+</description>
+    <target>debian-armhf</target>
+    <target-version>12</target-version>
+    <target-arch>armhf</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.5.0-beta1-debian-armhf-A32-12-tarball/versions/v0.5.0-beta1/NSK-v0.5.0-beta1_debian-armhf-12-armhf.tar.gz</tarball-url>
+    <tarball-checksum>4259fcc4385d6bafe1a079edd972e337ac67d5a33f69769a2c37d01cc75f4c5e</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> AIS Radar view </name>
@@ -11109,6 +11001,42 @@ mayara_pi displays marine radar as a chart overlay and in a PPI window. Unlike r
 https://dl.cloudsmith.io/public/opencpn-radar-pi/mayara-beta/raw/names/mayara_pi-0.1.6.0-debian-x86_64-12-bookworm-tarball/versions/v0.1.6-beta.1/mayara_pi-0.1.6.0-debian-x86_64-12-bookworm.tar.gz
 </tarball-url>
     <info-url> https://github.com/opencpn-radar-pi/mayara_pi </info-url>
+  </plugin>
+  <plugin version="1">
+    <name>ObjSearch</name>
+    <version>v0.31.0-beta1</version>
+    <release>0</release>
+    <summary>Chart object search plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/objsearch_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
+    <description>Vector chart object search  plugin for OpenCPN
+</description>
+    <target>msvc-wx32</target>
+    <target-version>10</target-version>
+    <target-arch>x86</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.31.0-beta1-msvc-wx32-10-tarball/versions/v0.31.0-beta1/ObjSearch-v0.31.0-beta1_msvc-wx32-10-x86.tar.gz</tarball-url>
+    <tarball-checksum>ef6356aaa08672d05a9ee08e1b765f2f0848f58f366c9c512875cfc10329ce5e</tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name>NSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>NMEA0183 and NMEA2000 to SignalK converter</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/nsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
+    <description>  NMEA0183 and NMEA2000 to SignalK converter
+</description>
+    <target>debian-x86_64</target>
+    <target-version>12</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.5.0-beta1-debian-x86_64-12-tarball/versions/v0.5.0-beta1/NSK-v0.5.0-beta1_debian-x86_64-12-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>71943bbcebe3d2434461b0cd6149a3dec5a443f4a2b312f6aa5797d3fd1552ac</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> NavicoAutopilot </name>
@@ -11266,24 +11194,6 @@ https://dl.cloudsmith.io/public/opencpn/tactics-prod/raw/names/tactics_pi-1.0.81
     <info-url> https://opencpn.org/OpenCPN/plugins/tactics.html </info-url>
   </plugin>
   <plugin version="1">
-    <name>DashboardSK</name>
-    <version>v0.4.0-beta4</version>
-    <release>0</release>
-    <summary>DashboardSK plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/dashboardsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
-    <description>DashboardSK plugin for OpenCPN
-</description>
-    <target>android-armhf</target>
-    <target-version>16</target-version>
-    <target-arch>armhf</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.4.0-beta4-android-armhf-A32-16-tarball/versions/v0.4.0-beta4/DashboardSK-v0.4.0-beta4_android-armhf-16-armhf.tar.gz</tarball-url>
-    <tarball-checksum>b203e3dda7c15f7e9395dd7f7c7af645d954021252a3afeec5e0179b1b9459aa</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> WeatherRouting </name>
     <version> 1.15.45.7 </version>
     <release> 7 </release>
@@ -11344,6 +11254,24 @@ Radar PlugIn for OpenCPN Shows AIS targets in a radar style view.
 https://dl.cloudsmith.io/public/opencpn/aisradar-prod/raw/names/aisradar_pi-1.4.11.5-debian-armhf-10-buster-armhf-tarball/versions/v1.4.11.5/aisradar_pi-1.4.11.5-debian-armhf-10-buster-armhf.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/aisradarview.html </info-url>
+  </plugin>
+  <plugin version="1">
+    <name>DashboardSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>DashboardSK plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/dashboardsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
+    <description>DashboardSK plugin for OpenCPN
+</description>
+    <target>android-arm64</target>
+    <target-version>16</target-version>
+    <target-arch>arm64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.5.0-beta1-android-arm64-A64-16-tarball/versions/v0.5.0-beta1/DashboardSK-v0.5.0-beta1_android-arm64-16-arm64.tar.gz</tarball-url>
+    <tarball-checksum>16f1546890fcccea13d64ceb23b95e9ed7924c12518bba30d1936cc4abc5f97a</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> DashboardTactics </name>
@@ -11562,6 +11490,24 @@ https://dl.cloudsmith.io/public/opencpn/autotrackraymarine-prod/raw/names/AutoTr
     <info-url> https://opencpn-manuals.github.io/main/autotrackraymarine/index.html </info-url>
   </plugin>
   <plugin version="1">
+    <name>DashboardSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>DashboardSK plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/dashboardsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
+    <description>DashboardSK plugin for OpenCPN
+</description>
+    <target>flatpak-x86_64</target>
+    <target-version>26.08</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.5.0-beta1-flatpak-x86_64-26.08-tarball/versions/v0.5.0-beta1/DashboardSK-v0.5.0-beta1_flatpak-x86_64-26.08-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>49670efeea6084ca15edb2bfeb5ddfddc79a2999612e5054145c83b9ff8c6ea0</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> AutoTrackRaymarine </name>
     <version> 1.18.36.0 </version>
     <release> 0 </release>
@@ -11582,24 +11528,6 @@ Route tracking and remote control for Evolution pilots
 https://dl.cloudsmith.io/public/opencpn/autotrackraymarine-prod/raw/names/AutoTrackRaymarine_pi-1.18.36.0-darwin-wx315-x86_64-12.6.3-macos-tarball/versions/v1.18.36.0/AutoTrackRaymarine_pi-1.18.36.0-darwin-wx315-x86_64-12.6.3-macos.tar.gz
 </tarball-url>
     <info-url> https://opencpn-manuals.github.io/main/autotrackraymarine/index.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>DashboardSK</name>
-    <version>v0.4.0-beta4</version>
-    <release>0</release>
-    <summary>DashboardSK plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/dashboardsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
-    <description>DashboardSK plugin for OpenCPN
-</description>
-    <target>flatpak-x86_64</target>
-    <target-version>25.08</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.4.0-beta4-flatpak-x86_64-25.08-tarball/versions/v0.4.0-beta4/DashboardSK-v0.4.0-beta4_flatpak-x86_64-25.08-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>64a12d3be6d4a4fdfef377ded448f74794d69e1d0be7697ccb4898a790dfd0b0</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Polar </name>
@@ -11816,6 +11744,24 @@ https://dl.cloudsmith.io/public/opencpn/weatherfax-prod/raw/names/weatherfax_pi-
     <info-url> https://opencpn.org/OpenCPN/plugins/weatherfax.html </info-url>
   </plugin>
   <plugin version="1">
+    <name>ObjSearch</name>
+    <version>v0.31.0-beta1</version>
+    <release>0</release>
+    <summary>Chart object search plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/objsearch_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
+    <description>Vector chart object search  plugin for OpenCPN
+</description>
+    <target>android-armhf</target>
+    <target-version>16</target-version>
+    <target-arch>armhf</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.31.0-beta1-android-armhf-A32-16-tarball/versions/v0.31.0-beta1/ObjSearch-v0.31.0-beta1_android-armhf-16-armhf.tar.gz</tarball-url>
+    <tarball-checksum>310b041eb05e071cc88407c1ccfb51afca1627aaac23c14472ca177c3a715778</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> AutoTrackRaymarine </name>
     <version> 1.18.36.0 </version>
     <release> 0 </release>
@@ -11904,22 +11850,22 @@ https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.
     <info-url> https://opencpn.org/OpenCPN/plugins/draw.html </info-url>
   </plugin>
   <plugin version="1">
-    <name>ObjSearch</name>
-    <version>v0.30.0-beta1</version>
+    <name>DashboardSK</name>
+    <version>v0.5.0-beta1</version>
     <release>0</release>
-    <summary>Chart object search plugin for OpenCPN</summary>
+    <summary>DashboardSK plugin for OpenCPN</summary>
     <api-version>1.18</api-version>
     <open-source>yes</open-source>
     <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/objsearch_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
-    <description>Vector chart object search  plugin for OpenCPN
+    <source>https://github.com/nohal/dashboardsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
+    <description>DashboardSK plugin for OpenCPN
 </description>
     <target>debian-x86_64</target>
-    <target-version>12</target-version>
+    <target-version>13</target-version>
     <target-arch>x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.30.0-beta1-debian-x86_64-12-tarball/versions/v0.30.0-beta1/ObjSearch-v0.30.0-beta1_debian-x86_64-12-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>c557e6526a2ecd294268cb523ffca44d3e3a50d9a77347d59ff658bc7e94ae83</tarball-checksum>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.5.0-beta1-debian-x86_64-13-tarball/versions/v0.5.0-beta1/DashboardSK-v0.5.0-beta1_debian-x86_64-13-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>667a10d488b5cde88360913b9f558610d658139c336ddc4ca2c0a42a1cd140fd</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Climatology </name>
@@ -12045,24 +11991,6 @@ Radar PlugIn for OpenCPN Shows AIS targets in a radar style view.
 https://dl.cloudsmith.io/public/opencpn/aisradar-prod/raw/names/aisradar_pi-1.4.11.5-ubuntu-x86_64-wx32-22.04-jammy-tarball/versions/v1.4.11.5/aisradar_pi-1.4.11.5-ubuntu-x86_64-22.04-jammy.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/aisradarview.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>ObjSearch</name>
-    <version>v0.30.0-beta1</version>
-    <release>0</release>
-    <summary>Chart object search plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/objsearch_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
-    <description>Vector chart object search  plugin for OpenCPN
-</description>
-    <target>msvc-64</target>
-    <target-version>10</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.30.0-beta1-msvc-64-10-tarball/versions/v0.30.0-beta1/ObjSearch-v0.30.0-beta1_msvc-64-10-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>b6e72f4f9752f08145eaafb8b540756b6789cf19c1f5c97b90119f9d4a25dd87</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Testplugin </name>
@@ -12279,6 +12207,42 @@ WR features include: optimal routing subject to various constraints based on wea
 https://dl.cloudsmith.io/public/opencpn/weather-routing-prod/raw/names/weather_routing_pi-1.15.45.7-flatpak-aarch64-22.08-flatpak-tarball/versions/v1.15.45.7/weather_routing_pi-1.15.45.7-aarch64_flatpak-22.08.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/weatherroute.html </info-url>
+  </plugin>
+  <plugin version="1">
+    <name>DashboardSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>DashboardSK plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/dashboardsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
+    <description>DashboardSK plugin for OpenCPN
+</description>
+    <target>android-armhf</target>
+    <target-version>16</target-version>
+    <target-arch>armhf</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.5.0-beta1-android-armhf-A32-16-tarball/versions/v0.5.0-beta1/DashboardSK-v0.5.0-beta1_android-armhf-16-armhf.tar.gz</tarball-url>
+    <tarball-checksum>7f6e0afb93e61be1201885da93336d76e2e37920568396deb9b1b56f7d8d283d</tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name>ObjSearch</name>
+    <version>v0.31.0-beta1</version>
+    <release>0</release>
+    <summary>Chart object search plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/objsearch_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
+    <description>Vector chart object search  plugin for OpenCPN
+</description>
+    <target>debian-armhf</target>
+    <target-version>13</target-version>
+    <target-arch>armhf</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.31.0-beta1-debian-armhf-A32-13-tarball/versions/v0.31.0-beta1/ObjSearch-v0.31.0-beta1_debian-armhf-13-armhf.tar.gz</tarball-url>
+    <tarball-checksum>d943aab4b2ad12f84ae28e68e6012673eb47d1c077d47fade8f3d35097c59777</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Logbook </name>
@@ -12858,6 +12822,24 @@ https://dl.cloudsmith.io/public/opencpn/climatology-prod/raw/names/climatology_p
     <info-url> https://opencpn.org/OpenCPN/plugins/climatology.html </info-url>
   </plugin>
   <plugin version="1">
+    <name>ObjSearch</name>
+    <version>v0.31.0-beta1</version>
+    <release>0</release>
+    <summary>Chart object search plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/objsearch_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
+    <description>Vector chart object search  plugin for OpenCPN
+</description>
+    <target>msvc-64</target>
+    <target-version>10</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.31.0-beta1-msvc-64-10-tarball/versions/v0.31.0-beta1/ObjSearch-v0.31.0-beta1_msvc-64-10-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>fa04ee8b72dbad727c72846dbeb81c2fdb8cf89b3db4903d9f2bf305c1035a61</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> o-charts </name>
     <version> v2.0.54_Beta </version>
     <release> 0 </release>
@@ -12928,24 +12910,6 @@ https://dl.cloudsmith.io/public/opencpn/autopilot-route-prod/raw/names/autopilot
     <info-url> https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:opencpn_user_manual:plugins:safety:odraw1.6_pi </info-url>
   </plugin>
   <plugin version="1">
-    <name>NSK</name>
-    <version>v0.4.0-beta1</version>
-    <release>0</release>
-    <summary>NMEA0183 to SignalK converter</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/nsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
-    <description>  NMEA0183 to SignalK converter
-</description>
-    <target>debian-x86_64</target>
-    <target-version>13</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.4.0-beta1-debian-x86_64-13-tarball/versions/v0.4.0-beta1/NSK-v0.4.0-beta1_debian-x86_64-13-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>9eee4b67552b4f6c05167781794c7a24d7e2e7825a0f20e77680fa3f81178909</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> WeatherFax </name>
     <version> 1.9.20.0 </version>
     <release> 0 </release>
@@ -12968,6 +12932,24 @@ https://dl.cloudsmith.io/public/opencpn/weatherfax-prod/raw/names/weatherfax_pi-
     <info-url> https://opencpn.org/OpenCPN/plugins/weatherfax.html </info-url>
   </plugin>
   <plugin version="1">
+    <name>DashboardSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>DashboardSK plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/dashboardsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
+    <description>DashboardSK plugin for OpenCPN
+</description>
+    <target>debian-arm64</target>
+    <target-version>12</target-version>
+    <target-arch>arm64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.5.0-beta1-debian-arm64-A64-12-tarball/versions/v0.5.0-beta1/DashboardSK-v0.5.0-beta1_debian-arm64-12-arm64.tar.gz</tarball-url>
+    <tarball-checksum>1276b57827bae719cbfd651858bed3e1b7d86fcb1b74e38219b9390320a6e0dc</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> rtlsdr </name>
     <version> 1.4.8.0 </version>
     <release> 0 </release>
@@ -12988,24 +12970,6 @@ Automatically controls external command-line tools for software radio, options f
 https://dl.cloudsmith.io/public/opencpn/rtlsdr-prod/raw/names/rtlsdr_pi-1.4.8.0-debian-x86_64-10-buster-tarball/versions/v1.4.8.0/rtlsdr_pi-1.4.8.0-debian-x86_64-10-buster.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/rtlsdr.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>DashboardSK</name>
-    <version>v0.4.0-beta4</version>
-    <release>0</release>
-    <summary>DashboardSK plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/dashboardsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
-    <description>DashboardSK plugin for OpenCPN
-</description>
-    <target>debian-armhf</target>
-    <target-version>13</target-version>
-    <target-arch>armhf</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.4.0-beta4-debian-armhf-A32-13-tarball/versions/v0.4.0-beta4/DashboardSK-v0.4.0-beta4_debian-armhf-13-armhf.tar.gz</tarball-url>
-    <tarball-checksum>fdc08d4c3df91f02742d6b13fd68e5e83d1df950946f499ef75859c9c7163c18</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> OCPN Draw </name>
@@ -13154,6 +13118,24 @@ Engine Dashboard, Displays Engine RPM, Oil Pressure, Water Temperature, Alternat
 https://dl.cloudsmith.io/public/steven-adler/engineplugin-prod/raw/names/engine_dashboard_pi-1.3.0.0-ubuntu-x86_64-14.04-trusty-tarball/versions/v1.3/engine_dashboard_pi-1.3.0.0-ubuntu-x86_64-14.04-trusty.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:developer_manual:plugins:beta_plugins:engine-dash </info-url>
+  </plugin>
+  <plugin version="1">
+    <name>NSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>NMEA0183 and NMEA2000 to SignalK converter</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/nsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
+    <description>  NMEA0183 and NMEA2000 to SignalK converter
+</description>
+    <target>flatpak-x86_64</target>
+    <target-version>26.08</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.5.0-beta1-flatpak-x86_64-26.08-tarball/versions/v0.5.0-beta1/NSK-v0.5.0-beta1_flatpak-x86_64-26.08-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>c6c9e7c90a42480e8f5bf61b4562a39a8c27e8c808a78a4bdc231884925bfa23</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Autopilot Route </name>
@@ -14343,6 +14325,24 @@ be imported into OpenCPN to assist in performing searches.
     <tarball-checksum> 750fc1564b3f2fdaa7d0700bb23aee1cc28c539bb2e900200e20af5a9cce080e </tarball-checksum>
   </plugin>
   <plugin version="1">
+    <name>ObjSearch</name>
+    <version>v0.31.0-beta1</version>
+    <release>0</release>
+    <summary>Chart object search plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/objsearch_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
+    <description>Vector chart object search  plugin for OpenCPN
+</description>
+    <target>debian-x86_64</target>
+    <target-version>13</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.31.0-beta1-debian-x86_64-13-tarball/versions/v0.31.0-beta1/ObjSearch-v0.31.0-beta1_debian-x86_64-13-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>c70293e059cea94ec9f1769c9c9db6cab918cbf2063107701cf2a66dfcdcb10d</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> Windvane </name>
     <version> 1.0.28.0 </version>
     <release> 0 </release>
@@ -14497,6 +14497,24 @@ https://dl.cloudsmith.io/public/opencpn/climatology-prod/raw/names/climatology_p
     <info-url> https://opencpn.org/OpenCPN/plugins/climatology.html </info-url>
   </plugin>
   <plugin version="1">
+    <name>NSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>NMEA0183 and NMEA2000 to SignalK converter</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/nsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
+    <description>  NMEA0183 and NMEA2000 to SignalK converter
+</description>
+    <target>flatpak-x86_64</target>
+    <target-version>25.08</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.5.0-beta1-flatpak-x86_64-25.08-tarball/versions/v0.5.0-beta1/NSK-v0.5.0-beta1_flatpak-x86_64-25.08-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>10a4c13906ecbb14048aa2db6b9cd563faa9c647e8c8707ce883b2801223046e</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> S63 </name>
     <version> 1.17.1 </version>
     <release> 0 </release>
@@ -14581,42 +14599,6 @@ Engine Dashboard, Displays Engine RPM, Oil Pressure, Water Temperature, Alternat
 https://dl.cloudsmith.io/public/steven-adler/engineplugin-prod/raw/names/engine_dashboard_pi-1.3.0.0-flatpak-x86_64-18.08-flatpak-tarball/versions/v1.3/engine_dashboard_pi-1.3.0.0-x86_64_flatpak-18.08.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:developer_manual:plugins:beta_plugins:engine-dash </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>NSK</name>
-    <version>v0.4.0-beta1</version>
-    <release>0</release>
-    <summary>NMEA0183 to SignalK converter</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/nsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
-    <description>  NMEA0183 to SignalK converter
-</description>
-    <target>debian-armhf</target>
-    <target-version>13</target-version>
-    <target-arch>armhf</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.4.0-beta1-debian-armhf-A32-13-tarball/versions/v0.4.0-beta1/NSK-v0.4.0-beta1_debian-armhf-13-armhf.tar.gz</tarball-url>
-    <tarball-checksum>d91d404a5268204d0c611bdc99412d0113b11d4bc84ada6420be425e9a39c39b</tarball-checksum>
-  </plugin>
-  <plugin version="1">
-    <name>DashboardSK</name>
-    <version>v0.4.0-beta4</version>
-    <release>0</release>
-    <summary>DashboardSK plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/dashboardsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
-    <description>DashboardSK plugin for OpenCPN
-</description>
-    <target>debian-x86_64</target>
-    <target-version>13</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.4.0-beta4-debian-x86_64-13-tarball/versions/v0.4.0-beta4/DashboardSK-v0.4.0-beta4_debian-x86_64-13-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>f0db3116cb74445057780a41b0a43c5b970a1fe8ef1f05ff2fbdb431f5f9d416</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> S63 </name>
@@ -15264,6 +15246,24 @@ https://dl.cloudsmith.io/public/opencpn/rtlsdr-prod/raw/names/rtlsdr_pi-1.4.8.0-
     <tarball-checksum>6017914dba79158398bba89cceeb8fc0d88171e9cec34c9a5c363b66e674052e</tarball-checksum>
   </plugin>
   <plugin version="1">
+    <name>NSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>NMEA0183 and NMEA2000 to SignalK converter</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/nsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
+    <description>  NMEA0183 and NMEA2000 to SignalK converter
+</description>
+    <target>android-armhf</target>
+    <target-version>16</target-version>
+    <target-arch>armhf</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.5.0-beta1-android-armhf-A32-16-tarball/versions/v0.5.0-beta1/NSK-v0.5.0-beta1_android-armhf-16-armhf.tar.gz</tarball-url>
+    <tarball-checksum>7c5b7d431269a124365cd6ca2da211c27f683e1b099ab9080d814212ae3cf87b</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> Testplugin </name>
     <version> 1.0.371.0 </version>
     <release> 0 </release>
@@ -15650,24 +15650,6 @@ search LogbookKonni
     <tarball-checksum> bbee4755b4caef1ab5711ea077192ccdad93dc3715e3b44176d085a9d0cd5563 </tarball-checksum>
   </plugin>
   <plugin version="1">
-    <name>DashboardSK</name>
-    <version>v0.4.0-beta4</version>
-    <release>0</release>
-    <summary>DashboardSK plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/dashboardsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
-    <description>DashboardSK plugin for OpenCPN
-</description>
-    <target>darwin-wx32</target>
-    <target-version>10</target-version>
-    <target-arch>arm64;x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.4.0-beta4-darwin-wx32-universal-10-tarball/versions/v0.4.0-beta4/DashboardSK-v0.4.0-beta4_darwin-wx32-10-arm64-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>c1412f04fc79d2979e4bee8a7bc6d6ec17209eb6c4dc5489eb02c0eb1335975d</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> Plots </name>
     <version> 2.3.13.0 </version>
     <release> 0 </release>
@@ -15948,6 +15930,24 @@ OpenCPN.
     <tarball-checksum> 6fb696cec3bbed6d8fd47f05abcf37021e7ed818024b09c0fe78681a510a0584 </tarball-checksum>
   </plugin>
   <plugin version="1">
+    <name>ObjSearch</name>
+    <version>v0.31.0-beta1</version>
+    <release>0</release>
+    <summary>Chart object search plugin for OpenCPN</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/objsearch_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
+    <description>Vector chart object search  plugin for OpenCPN
+</description>
+    <target>debian-arm64</target>
+    <target-version>13</target-version>
+    <target-arch>arm64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.31.0-beta1-debian-arm64-A64-13-tarball/versions/v0.31.0-beta1/ObjSearch-v0.31.0-beta1_debian-arm64-13-arm64.tar.gz</tarball-url>
+    <tarball-checksum>33b02b0c51b57590bb46608ec3d34d76c7e882d5dcea573489862b6df41672f0</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> otcurrent </name>
     <version> v4.3.0 </version>
     <release> 0 </release>
@@ -16089,24 +16089,6 @@ Nautical almanac: sun, moon, planets and navigational stars. Compute position fi
 https://dl.cloudsmith.io/public/opencpn/celestial-navigation-beta/raw/names/celestial_navigation_pi-2.4.53.0-flatpak-x86_64-24.08-flatpak-tarball/versions/v2.4.53.0/celestial_navigation_pi-2.4.53.0-x86_64_flatpak-24.08.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/celestialnav.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>ObjSearch</name>
-    <version>v0.30.0-beta1</version>
-    <release>0</release>
-    <summary>Chart object search plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/objsearch_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
-    <description>Vector chart object search  plugin for OpenCPN
-</description>
-    <target>msvc-wx32</target>
-    <target-version>10</target-version>
-    <target-arch>x86</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.30.0-beta1-msvc-wx32-10-tarball/versions/v0.30.0-beta1/ObjSearch-v0.30.0-beta1_msvc-wx32-10-x86.tar.gz</tarball-url>
-    <tarball-checksum>8f5ebb28f96115fed51708508648e3478e0bc73ed08d4a679018e54424200c62</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> NavicoAutopilot </name>
@@ -16430,24 +16412,6 @@ https://dl.cloudsmith.io/public/opencpn/autotrackraymarine-prod/raw/names/AutoTr
     <tarball-checksum> 9157072c146d3641dbb1abc42fdac13bae9b5ba7d9cab28b8d619331616dd284 </tarball-checksum>
   </plugin>
   <plugin version="1">
-    <name>NSK</name>
-    <version>v0.4.0-beta1</version>
-    <release>0</release>
-    <summary>NMEA0183 to SignalK converter</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/nsk_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
-    <description>  NMEA0183 to SignalK converter
-</description>
-    <target>flatpak-aarch64</target>
-    <target-version>26.08</target-version>
-    <target-arch>aarch64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.4.0-beta1-flatpak-aarch64-A64-26.08-tarball/versions/v0.4.0-beta1/NSK-v0.4.0-beta1_flatpak-aarch64-26.08-aarch64.tar.gz</tarball-url>
-    <tarball-checksum>8f31aff506d85dc8bf851aab25ae19ca440016bbb78e1ff8474495eb633d837d</tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> S63 </name>
     <version> 1.17.1 </version>
     <release> 0 </release>
@@ -16574,6 +16538,24 @@ testplugin Plugin is used to test out the ODraw API and demonstrate how to use i
 https://dl.cloudsmith.io/public/opencpn/testplugin-beta/raw/names/testplugin_pi-1.0.371.0-debian-arm64-12-bookworm-arm64-tarball/versions/1.0.371.0+15964.e3d1193/testplugin_pi-1.0.371.0-debian-arm64-12-bookworm-arm64.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:opencpn_user_manual:plugins:safety:odraw1.6_pi </info-url>
+  </plugin>
+  <plugin version="1">
+    <name>NSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>NMEA0183 and NMEA2000 to SignalK converter</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/nsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
+    <description>  NMEA0183 and NMEA2000 to SignalK converter
+</description>
+    <target>android-arm64</target>
+    <target-version>16</target-version>
+    <target-arch>arm64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.5.0-beta1-android-arm64-A64-16-tarball/versions/v0.5.0-beta1/NSK-v0.5.0-beta1_android-arm64-16-arm64.tar.gz</tarball-url>
+    <tarball-checksum>d40d85d4b7542c488212c594043d613f357a1c56da8668b8b57b4435055f59d0</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Autopilot Route </name>
@@ -16794,6 +16776,24 @@ https://dl.cloudsmith.io/public/opencpn/squiddio-prod/raw/names/squiddio_pi-1.3.
     <info-url> https://opencpn.org/OpenCPN/plugins/squiddio.html </info-url>
   </plugin>
   <plugin version="1">
+    <name>NSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>NMEA0183 and NMEA2000 to SignalK converter</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/nsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
+    <description>  NMEA0183 and NMEA2000 to SignalK converter
+</description>
+    <target>msvc-64</target>
+    <target-version>10</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.5.0-beta1-msvc-64-10-tarball/versions/v0.5.0-beta1/NSK-v0.5.0-beta1_msvc-64-10-x86_64.tar.gz</tarball-url>
+    <tarball-checksum>311ce3b0092e1f63ee09eaab2ceedc5b359d7486e81e7655250b0e947372b5b9</tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> FindIt </name>
     <version> 1.3.56.8 </version>
     <release> 8 </release>
@@ -16942,6 +16942,24 @@ Dashboard PlugIn with Tactics for OpenCPN Provides navigation instruments enhanc
 https://dl.cloudsmith.io/public/opencpn/dashboardtactics-beta/raw/names/dashboard_tactics_pi-1.7.61.0-debian-armhf-11-bullseye-armhf-tarball/versions/v1.7.61.0/dashboard_tactics_pi-1.7.61.0-debian-armhf-11-bullseye-armhf.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/dashboardtactics.html </info-url>
+  </plugin>
+  <plugin version="1">
+    <name>NSK</name>
+    <version>v0.5.0-beta1</version>
+    <release>0</release>
+    <summary>NMEA0183 and NMEA2000 to SignalK converter</summary>
+    <api-version>1.18</api-version>
+    <open-source>yes</open-source>
+    <author>Pavel Kalian</author>
+    <source>https://github.com/nohal/nsk_pi</source>
+    <info-url>https://opencpn.org/OpenCPN/plugins/nsk.html</info-url>
+    <description>  NMEA0183 and NMEA2000 to SignalK converter
+</description>
+    <target>debian-armhf</target>
+    <target-version>13</target-version>
+    <target-arch>armhf</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-beta/raw/names/NSK-v0.5.0-beta1-debian-armhf-A32-13-tarball/versions/v0.5.0-beta1/NSK-v0.5.0-beta1_debian-armhf-13-armhf.tar.gz</tarball-url>
+    <tarball-checksum>9e124968138d9184d108f908194c12aa04679f7011b35426209b972ef0ca0b89</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> StatusBar </name>
@@ -17394,7 +17412,7 @@ easier future predictions.
   </plugin>
   <plugin version="1">
     <name>DashboardSK</name>
-    <version>v0.4.0-beta4</version>
+    <version>v0.5.0-beta1</version>
     <release>0</release>
     <summary>DashboardSK plugin for OpenCPN</summary>
     <api-version>1.18</api-version>
@@ -17404,11 +17422,11 @@ easier future predictions.
     <info-url>https://opencpn.org/OpenCPN/plugins/dashboardSK.html</info-url>
     <description>DashboardSK plugin for OpenCPN
 </description>
-    <target>flatpak-x86_64</target>
-    <target-version>26.08</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.4.0-beta4-flatpak-x86_64-26.08-tarball/versions/v0.4.0-beta4/DashboardSK-v0.4.0-beta4_flatpak-x86_64-26.08-x86_64.tar.gz</tarball-url>
-    <tarball-checksum>a81469a2dab2be701aba6af729d2727f53beac4b615ec66cb40702006e1dcf5e</tarball-checksum>
+    <target>debian-armhf</target>
+    <target-version>12</target-version>
+    <target-arch>armhf</target-arch>
+    <tarball-url>https://dl.cloudsmith.io/public/nohal/dashboardsk_pi-beta/raw/names/DashboardSK-v0.5.0-beta1-debian-armhf-A32-12-tarball/versions/v0.5.0-beta1/DashboardSK-v0.5.0-beta1_debian-armhf-12-armhf.tar.gz</tarball-url>
+    <tarball-checksum>f2257edcb927d1100b45675e3cbdab3e1270e6bbb1fe7506f51cc11e4a72fbf0</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> WeatherFax </name>
@@ -18218,24 +18236,6 @@ OCPN_DRAW (OD) is a plugin that extends the capability of OCPN to include non-st
 https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.8.63.0-debian-arm64-11-bullseye-arm64-tarball/versions/1.8.63.0+8197.6d80cb1/ocpn_draw_pi-1.8.63.0-debian-arm64-11-bullseye-arm64.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/draw.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name>ObjSearch</name>
-    <version>v0.30.0-beta1</version>
-    <release>0</release>
-    <summary>Chart object search plugin for OpenCPN</summary>
-    <api-version>1.18</api-version>
-    <open-source>yes</open-source>
-    <author>Pavel Kalian</author>
-    <source>https://github.com/nohal/objsearch_pi</source>
-    <info-url>https://opencpn.org/OpenCPN/plugins/objsearch.html</info-url>
-    <description>Vector chart object search  plugin for OpenCPN
-</description>
-    <target>debian-arm64</target>
-    <target-version>12</target-version>
-    <target-arch>arm64</target-arch>
-    <tarball-url>https://dl.cloudsmith.io/public/nohal/objsearch_pi-beta/raw/names/ObjSearch-v0.30.0-beta1-debian-arm64-A64-12-tarball/versions/v0.30.0-beta1/ObjSearch-v0.30.0-beta1_debian-arm64-12-arm64.tar.gz</tarball-url>
-    <tarball-checksum>fda2ceb56aa34111551b4ce3c54a2779dda970989fd4863a5219176c40e4f819</tarball-checksum>
   </plugin>
   <plugin version="1">
     <name>IACFleet</name>
