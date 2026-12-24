@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <plugin version="1">
   <name> Celestial Navigation </name>
-  <version> 2.9.17.0 </version>
+  <version> 2.9.19.0 </version>
   <release> 0 </release>
   <summary> Celestial Navigation Plugin for OpenCPN </summary>
 
@@ -14,13 +14,13 @@
     Offline nautical almanac, sight planning and ranking, time-tagged running fixes, sequence analysis, horizon events, time integrity, optional DE440s navigation precision and a solar-eclipse planner.
   </description>
 
-  <target>android-arm64</target>
-  <build-target>android</build-target>
+  <target>flatpak-aarch64</target>
+  <build-target>flatpak</build-target>
   <build-gtk />
-  <target-version>16</target-version>
-  <target-arch>arm64</target-arch>
+  <target-version>26.08</target-version>
+  <target-arch>aarch64</target-arch>
   <tarball-url>
-    https://dl.cloudsmith.io/public/opencpn/celestial-navigation-prod/raw/names/celestial_navigation_pi-2.9.17.0-android-arm64-16-android-arm64-tarball/versions/2.9.17.0+10051.5bea83c/celestial_navigation_pi-2.9.17.0-android-arm64-16-android-arm64.tar.gz
+    https://dl.cloudsmith.io/public/opencpn/celestial-navigation-prod/raw/names/celestial_navigation_pi-2.9.19.0-flatpak-aarch64-26.08-flatpak-tarball/versions/2.9.19.0+10103.b572b18/celestial_navigation_pi-2.9.19.0-flatpak-aarch64-26.08-flatpak.tar.gz
   </tarball-url>
   <info-url> https://opencpn.org/OpenCPN/plugins/celestialnav.html </info-url>
 </plugin>
