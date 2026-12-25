@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
 <plugins>
   <version>0.0.0</version>
-  <date>2026-12-25 02:01</date>
+  <date>2026-12-25 04:40</date>
   <plugin version="1">
     <name> AisLive </name>
     <version> v1.0.0 </version>
@@ -8213,25 +8213,6 @@ data from itself. This can be replayed to simulate collision situations.
     <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
 Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
  </description>
-    <target>android-arm64</target>
-    <target-version>16</target-version>
-    <target-arch>arm64</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.00.0-android-arm64-A64-16-tarball/versions/v1.4.00.0/VDR-v1.4.00.0_android-arm64-16-arm64.tar.gz </tarball-url>
-    <tarball-checksum> c08f317fcfc6494ca0f51140c4dc134f1c43268691694cf3a0b8567b5182904e </tarball-checksum>
-  </plugin>
-  <plugin version="1">
-    <name> VDR </name>
-    <version> v1.4.00.0 </version>
-    <release> 0 </release>
-    <summary> Voyage Data Recorder </summary>
-    <api-version> 1.18 </api-version>
-    <open-source> yes </open-source>
-    <author> Rick Gleason </author>
-    <source>  </source>
-    <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
-    <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
-Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
- </description>
     <target>android-armhf</target>
     <target-version>16</target-version>
     <target-arch>armhf</target-arch>
@@ -8517,15 +8498,15 @@ Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test p
     <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
 Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
  </description>
-    <target>android-arm64</target>
+    <target>android-armhf</target>
     <target-version>16</target-version>
-    <target-arch>arm64</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.02.0-android-arm64-A64-16-tarball/versions/v1.4.02.0/VDR-v1.4.02.0_android-arm64-16-arm64.tar.gz </tarball-url>
-    <tarball-checksum> d25cbe1ecebe753223ef28c28dfd97771c40e803b7e1cb18596c44706ff7807e </tarball-checksum>
+    <target-arch>armhf</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.02.0-android-armhf-A32-16-tarball/versions/v1.4.02.0/VDR-v1.4.02.0_android-armhf-16-armhf.tar.gz </tarball-url>
+    <tarball-checksum> cbcc3413a892532000a9bb891af751259c0524183ba60b24c396065ee3dd9f17 </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> VDR </name>
-    <version> v1.4.02.0 </version>
+    <version> v1.4.03.0 </version>
     <release> 0 </release>
     <summary> Voyage Data Recorder </summary>
     <api-version> 1.18 </api-version>
@@ -8536,11 +8517,296 @@ Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test p
     <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
 Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
  </description>
-    <target>android-armhf</target>
+    <target>android-arm64</target>
     <target-version>16</target-version>
-    <target-arch>armhf</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.02.0-android-armhf-A32-16-tarball/versions/v1.4.02.0/VDR-v1.4.02.0_android-armhf-16-armhf.tar.gz </tarball-url>
-    <tarball-checksum> cbcc3413a892532000a9bb891af751259c0524183ba60b24c396065ee3dd9f17 </tarball-checksum>
+    <target-arch>arm64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.03.0-android-arm64-A64-16-tarball/versions/v1.4.03.0/VDR-v1.4.03.0_android-arm64-16-arm64.tar.gz </tarball-url>
+    <tarball-checksum> 55ed302e9bc84954ad36ad2f53d23d09423bea81605c6c7ab3881a80b8e683cc </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> VDR </name>
+    <version> v1.4.03.0 </version>
+    <release> 0 </release>
+    <summary> Voyage Data Recorder </summary>
+    <api-version> 1.19 </api-version>
+    <open-source> yes </open-source>
+    <author> Rick Gleason </author>
+    <source>  </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
+    <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
+Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
+ </description>
+    <target>darwin-wx32</target>
+    <target-version>10</target-version>
+    <target-arch>arm64;x86_64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.03.0-darwin-wx32-universal-10-tarball/versions/v1.4.03.0/VDR-v1.4.03.0_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
+    <tarball-checksum> 979786d3b1fe3f8ecbafeea007d5214d253d41fd39cad0130af7491149282e11 </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> VDR </name>
+    <version> v1.4.03.0 </version>
+    <release> 0 </release>
+    <summary> Voyage Data Recorder </summary>
+    <api-version> 1.19 </api-version>
+    <open-source> yes </open-source>
+    <author> Rick Gleason </author>
+    <source>  </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
+    <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
+Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
+ </description>
+    <target>debian-arm64</target>
+    <target-version>12</target-version>
+    <target-arch>arm64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.03.0-debian-arm64-A64-12-tarball/versions/v1.4.03.0/VDR-v1.4.03.0_debian-arm64-12-arm64.tar.gz </tarball-url>
+    <tarball-checksum> 38eb5f99b275c2ff10e7ddba46ba6c9bc6d48beefed103f31de51b808ae149cb </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> VDR </name>
+    <version> v1.4.03.0 </version>
+    <release> 0 </release>
+    <summary> Voyage Data Recorder </summary>
+    <api-version> 1.19 </api-version>
+    <open-source> yes </open-source>
+    <author> Rick Gleason </author>
+    <source>  </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
+    <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
+Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
+ </description>
+    <target>debian-arm64</target>
+    <target-version>13</target-version>
+    <target-arch>arm64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.03.0-debian-arm64-A64-13-tarball/versions/v1.4.03.0/VDR-v1.4.03.0_debian-arm64-13-arm64.tar.gz </tarball-url>
+    <tarball-checksum> 7ed1aa2e2afa8fb8d1f15d5747e779c522aaf63db56630fe9fa2bc57deed2bcc </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> VDR </name>
+    <version> v1.4.03.0 </version>
+    <release> 0 </release>
+    <summary> Voyage Data Recorder </summary>
+    <api-version> 1.19 </api-version>
+    <open-source> yes </open-source>
+    <author> Rick Gleason </author>
+    <source>  </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
+    <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
+Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
+ </description>
+    <target>debian-arm64</target>
+    <target-version>14</target-version>
+    <target-arch>arm64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.03.0-debian-arm64-A64-14-tarball/versions/v1.4.03.0/VDR-v1.4.03.0_debian-arm64-14-arm64.tar.gz </tarball-url>
+    <tarball-checksum> 2cb717ee45d38195c3eddf9520370e904036d2a15daf71ddb438896aee4046c5 </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> VDR </name>
+    <version> v1.4.03.0 </version>
+    <release> 0 </release>
+    <summary> Voyage Data Recorder </summary>
+    <api-version> 1.19 </api-version>
+    <open-source> yes </open-source>
+    <author> Rick Gleason </author>
+    <source>  </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
+    <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
+Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
+ </description>
+    <target>debian-x86_64</target>
+    <target-version>12</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.03.0-debian-x86_64-12-tarball/versions/v1.4.03.0/VDR-v1.4.03.0_debian-x86_64-12-x86_64.tar.gz </tarball-url>
+    <tarball-checksum> 72136b791438a7d73627156342d2080c7fc5b238043d6f1bcc3e1581798f90ee </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> VDR </name>
+    <version> v1.4.03.0 </version>
+    <release> 0 </release>
+    <summary> Voyage Data Recorder </summary>
+    <api-version> 1.19 </api-version>
+    <open-source> yes </open-source>
+    <author> Rick Gleason </author>
+    <source>  </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
+    <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
+Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
+ </description>
+    <target>debian-x86_64</target>
+    <target-version>13</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.03.0-debian-x86_64-13-tarball/versions/v1.4.03.0/VDR-v1.4.03.0_debian-x86_64-13-x86_64.tar.gz </tarball-url>
+    <tarball-checksum> 56d000591afd22083f5fba04b8192e6a351e3acd0bbcec455f392a8d47eb7ffb </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> VDR </name>
+    <version> v1.4.03.0 </version>
+    <release> 0 </release>
+    <summary> Voyage Data Recorder </summary>
+    <api-version> 1.19 </api-version>
+    <open-source> yes </open-source>
+    <author> Rick Gleason </author>
+    <source>  </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
+    <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
+Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
+ </description>
+    <target>debian-x86_64</target>
+    <target-version>14</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.03.0-debian-x86_64-14-tarball/versions/v1.4.03.0/VDR-v1.4.03.0_debian-x86_64-14-x86_64.tar.gz </tarball-url>
+    <tarball-checksum> 1bc9a7c3b7ec6509efc45077f9b2ea48f9c2ff2aabb8b2ad846cd2d634c88053 </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> VDR </name>
+    <version> v1.4.03.0 </version>
+    <release> 0 </release>
+    <summary> Voyage Data Recorder </summary>
+    <api-version> 1.19 </api-version>
+    <open-source> yes </open-source>
+    <author> Rick Gleason </author>
+    <source>  </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
+    <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
+Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
+ </description>
+    <target>flatpak-aarch64</target>
+    <target-version>24.08</target-version>
+    <target-arch>aarch64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.03.0-flatpak-aarch64-A64-24.08-tarball/versions/v1.4.03.0/VDR-v1.4.03.0_flatpak-aarch64-24.08-aarch64.tar.gz </tarball-url>
+    <tarball-checksum> 1b2010d445f66b113bdc98bf74ccec0af936d96aa9352c21cd020e14b38b69f8 </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> VDR </name>
+    <version> v1.4.03.0 </version>
+    <release> 0 </release>
+    <summary> Voyage Data Recorder </summary>
+    <api-version> 1.19 </api-version>
+    <open-source> yes </open-source>
+    <author> Rick Gleason </author>
+    <source>  </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
+    <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
+Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
+ </description>
+    <target>flatpak-aarch64</target>
+    <target-version>25.08</target-version>
+    <target-arch>aarch64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.03.0-flatpak-aarch64-A64-25.08-tarball/versions/v1.4.03.0/VDR-v1.4.03.0_flatpak-aarch64-25.08-aarch64.tar.gz </tarball-url>
+    <tarball-checksum> 9ad19c7cd1f947bd8a2555e155334e8b9a539276a5b5aa57d500656e921858cb </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> VDR </name>
+    <version> v1.4.03.0 </version>
+    <release> 0 </release>
+    <summary> Voyage Data Recorder </summary>
+    <api-version> 1.19 </api-version>
+    <open-source> yes </open-source>
+    <author> Rick Gleason </author>
+    <source>  </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
+    <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
+Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
+ </description>
+    <target>flatpak-aarch64</target>
+    <target-version>26.08</target-version>
+    <target-arch>aarch64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.03.0-flatpak-aarch64-A64-26.08-tarball/versions/v1.4.03.0/VDR-v1.4.03.0_flatpak-aarch64-26.08-aarch64.tar.gz </tarball-url>
+    <tarball-checksum> 3af55485000c63c81b34b138fa083cbfca41f36f00af4340b5eb8a94a009048c </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> VDR </name>
+    <version> v1.4.03.0 </version>
+    <release> 0 </release>
+    <summary> Voyage Data Recorder </summary>
+    <api-version> 1.19 </api-version>
+    <open-source> yes </open-source>
+    <author> Rick Gleason </author>
+    <source>  </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
+    <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
+Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
+ </description>
+    <target>flatpak-x86_64</target>
+    <target-version>24.08</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.03.0-flatpak-x86_64-24.08-tarball/versions/v1.4.03.0/VDR-v1.4.03.0_flatpak-x86_64-24.08-x86_64.tar.gz </tarball-url>
+    <tarball-checksum> 0470c8bb66955a00dcffb109df04d854242a288e43686a01934fa4406dad4f77 </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> VDR </name>
+    <version> v1.4.03.0 </version>
+    <release> 0 </release>
+    <summary> Voyage Data Recorder </summary>
+    <api-version> 1.19 </api-version>
+    <open-source> yes </open-source>
+    <author> Rick Gleason </author>
+    <source>  </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
+    <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
+Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
+ </description>
+    <target>flatpak-x86_64</target>
+    <target-version>25.08</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.03.0-flatpak-x86_64-25.08-tarball/versions/v1.4.03.0/VDR-v1.4.03.0_flatpak-x86_64-25.08-x86_64.tar.gz </tarball-url>
+    <tarball-checksum> eb3bab3cedb7c3c48a47686a4c770561b6d4ce964fa269fb9433d3036bbdff8a </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> VDR </name>
+    <version> v1.4.03.0 </version>
+    <release> 0 </release>
+    <summary> Voyage Data Recorder </summary>
+    <api-version> 1.19 </api-version>
+    <open-source> yes </open-source>
+    <author> Rick Gleason </author>
+    <source>  </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
+    <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
+Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
+ </description>
+    <target>flatpak-x86_64</target>
+    <target-version>26.08</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.03.0-flatpak-x86_64-26.08-tarball/versions/v1.4.03.0/VDR-v1.4.03.0_flatpak-x86_64-26.08-x86_64.tar.gz </tarball-url>
+    <tarball-checksum> b7414448c166db153fde3937a0352ae47410596f37ccba901bdf3b167926914d </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> VDR </name>
+    <version> v1.4.03.0 </version>
+    <release> 0 </release>
+    <summary> Voyage Data Recorder </summary>
+    <api-version> 1.19 </api-version>
+    <open-source> yes </open-source>
+    <author> Rick Gleason </author>
+    <source>  </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
+    <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
+Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
+ </description>
+    <target>msvc-64</target>
+    <target-version>10</target-version>
+    <target-arch>x86</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.03.0-msvc-64-10-tarball/versions/v1.4.03.0/VDR-v1.4.03.0_msvc-64-10-x86.tar.gz </tarball-url>
+    <tarball-checksum> 56168a283ea7f147793ffee66fec02bd88a3f5855dd023c5b6826818f10c722e </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> VDR </name>
+    <version> v1.4.03.0 </version>
+    <release> 0 </release>
+    <summary> Voyage Data Recorder </summary>
+    <api-version> 1.19 </api-version>
+    <open-source> yes </open-source>
+    <author> Rick Gleason </author>
+    <source>  </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/vdr.html </info-url>
+    <description> A Voyage Data Recorder (VDR) to record and play NMEA files.
+Save NMEA stream to a file.  Replay NMEA stream previously saved. Used to test plugins.
+ </description>
+    <target>msvc-wx32</target>
+    <target-version>10</target-version>
+    <target-arch>x86</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn/vdr-prod/raw/names/VDR-v1.4.03.0-msvc-wx32-10-tarball/versions/v1.4.03.0/VDR-v1.4.03.0_msvc-wx32-10-x86.tar.gz </tarball-url>
+    <tarball-checksum> d87de7e8db332d6c480836b13516a6633642186fdee1566c8eb712097253ae18 </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Admiralty Tide Tables Calculation </name>
