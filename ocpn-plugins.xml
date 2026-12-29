@@ -1,7 +1,7 @@
 <?xml version="1.0" ?>
 <plugins>
   <version>0.0.0</version>
-  <date>2026-12-24 15:50</date>
+  <date>2026-12-29 02:53</date>
   <plugin version="1">
     <name>Launcher</name>
     <version>v1.4.0-beta1</version>
@@ -659,31 +659,6 @@ https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.
     <info-url> https://opencpn.org/OpenCPN/plugins/draw.html </info-url>
   </plugin>
   <plugin version="1">
-    <name> Radar </name>
-    <version> v5.7.2-beta </version>
-    <release> 0 </release>
-    <summary> Overlays the radar picture on OpenCPN </summary>
-    <api-version> 1.18 </api-version>
-    <open-source> yes </open-source>
-    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
-    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
-    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
-    <description> Garmin, Navico and Raymarine radar support
-WARNING: OPENGL MODE IS REQUIRED!
-Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
-When a compass heading is provided it will allow radar overlay on the chart(s).
-It also allows separate display of a traditional radar picture (PPI).
-Supports (M)ARPA (even on radars that do not support this themselves),
-Guard zones, AIS overlay on PPI, and various radar dependent features
-such as dual radar range and Doppler.
- </description>
-    <target>flatpak-aarch64</target>
-    <target-version>24.08</target-version>
-    <target-arch>aarch64</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.2-beta-flatpak-aarch64-A64-24.08-tarball/versions/v5.7.2-beta/Radar-v5.7.2-beta_flatpak-aarch64-24.08-aarch64.tar.gz </tarball-url>
-    <tarball-checksum> 85ba0bae9d9fbdb17b430317305c2bf0da55ac714228f60582fe2634cd35e14c </tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> frcurrents </name>
     <version> v1.0.2-beta1 </version>
     <release>  </release>
@@ -726,31 +701,6 @@ oernc plugins. It thus obsoletes these two plugins.
     <target-arch>x86_64</target-arch>
     <tarball-url> https://dl.cloudsmith.io/public/opencpn/o-charts-beta/raw/names/o-charts-v2.0.54_Beta-debian-x86_64-13-tarball/versions/v2.0.54_Beta/o-charts-v2.0.54_Beta_debian-x86_64-13-x86_64.tar.gz </tarball-url>
     <tarball-checksum> d0fa6d8b2bb8e72801271a4db9162ecd67e15215293940202ab7eb225bf927f1 </tarball-checksum>
-  </plugin>
-  <plugin version="1">
-    <name> Radar </name>
-    <version> v5.7.2-beta </version>
-    <release> 0 </release>
-    <summary> Overlays the radar picture on OpenCPN </summary>
-    <api-version> 1.18 </api-version>
-    <open-source> yes </open-source>
-    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
-    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
-    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
-    <description> Garmin, Navico and Raymarine radar support
-WARNING: OPENGL MODE IS REQUIRED!
-Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
-When a compass heading is provided it will allow radar overlay on the chart(s).
-It also allows separate display of a traditional radar picture (PPI).
-Supports (M)ARPA (even on radars that do not support this themselves),
-Guard zones, AIS overlay on PPI, and various radar dependent features
-such as dual radar range and Doppler.
- </description>
-    <target>debian-x86_64</target>
-    <target-version>12</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.2-beta-debian-x86_64-12-tarball/versions/v5.7.2-beta/Radar-v5.7.2-beta_debian-x86_64-12-x86_64.tar.gz </tarball-url>
-    <tarball-checksum> 71ea2921e43466bf2414597b3c1fbbe652b2e0b884427a5aad779abf773c5df1 </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> OCPN Draw </name>
@@ -1147,31 +1097,6 @@ WR features include: optimal routing subject to various constraints based on wea
 https://dl.cloudsmith.io/public/opencpn/weather-routing-prod/raw/names/weather_routing_pi-1.15.45.7-debian-armhf-13-trixie-armhf-tarball/versions/v1.15.45.7/weather_routing_pi-1.15.45.7-debian-armhf-13-trixie-armhf.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/weatherroute.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name> Radar </name>
-    <version> v5.7.2-beta </version>
-    <release> 0 </release>
-    <summary> Overlays the radar picture on OpenCPN </summary>
-    <api-version> 1.18 </api-version>
-    <open-source> yes </open-source>
-    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
-    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
-    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
-    <description> Garmin, Navico and Raymarine radar support
-WARNING: OPENGL MODE IS REQUIRED!
-Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
-When a compass heading is provided it will allow radar overlay on the chart(s).
-It also allows separate display of a traditional radar picture (PPI).
-Supports (M)ARPA (even on radars that do not support this themselves),
-Guard zones, AIS overlay on PPI, and various radar dependent features
-such as dual radar range and Doppler.
- </description>
-    <target>debian-armhf</target>
-    <target-version>12</target-version>
-    <target-arch>armhf</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.2-beta-debian-armhf-A32-12-tarball/versions/v5.7.2-beta/Radar-v5.7.2-beta_debian-armhf-12-armhf.tar.gz </tarball-url>
-    <tarball-checksum> 5e7493f39596078c4e8ec484e7d2d1860d66624fdbc6126d2bede01c3c83cc1f </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Climatology </name>
@@ -2246,6 +2171,31 @@ https://dl.cloudsmith.io/public/opencpn/chartscale-prod/raw/names/chartscale_pi-
     <info-url> https://opencpn.org/OpenCPN/plugins/chartscale.html </info-url>
   </plugin>
   <plugin version="1">
+    <name> Radar </name>
+    <version> v5.7.3-beta </version>
+    <release> 0 </release>
+    <summary> Overlays the radar picture on OpenCPN </summary>
+    <api-version> 1.18 </api-version>
+    <open-source> yes </open-source>
+    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
+    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
+    <description> Garmin, Navico and Raymarine radar support
+WARNING: OPENGL MODE IS REQUIRED!
+Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
+When a compass heading is provided it will allow radar overlay on the chart(s).
+It also allows separate display of a traditional radar picture (PPI).
+Supports (M)ARPA (even on radars that do not support this themselves),
+Guard zones, AIS overlay on PPI, and various radar dependent features
+such as dual radar range and Doppler.
+ </description>
+    <target>flatpak-x86_64</target>
+    <target-version>24.08</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.3-beta-flatpak-x86_64-24.08-tarball/versions/v5.7.3-beta/Radar-v5.7.3-beta_flatpak-x86_64-24.08-x86_64.tar.gz </tarball-url>
+    <tarball-checksum> 276eb347e67d7c2b290378f57e7c99a8881b5a2a396c4f7cc5bee204bb2a5cb4 </tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name>Launcher</name>
     <version>v1.4.0-beta1</version>
     <release>0</release>
@@ -2407,31 +2357,6 @@ OpenCPN.
     <target-arch>x86_64</target-arch>
     <tarball-url> https://dl.cloudsmith.io/public/opencpn/otcurrent-prod/raw/names/otcurrent-v4.3.0-debian-wx32-x86_64-11-tarball/versions/v4.3.0/otcurrent-v4.3.0_debian-wx32-x86_64-11-x86_64.tar.gz </tarball-url>
     <tarball-checksum> e67936567388476e2998ddb98d8ce92314558c86a9bc40fd23bc38e7ba9fe4ba </tarball-checksum>
-  </plugin>
-  <plugin version="1">
-    <name> Radar </name>
-    <version> v5.7.2-beta </version>
-    <release> 0 </release>
-    <summary> Overlays the radar picture on OpenCPN </summary>
-    <api-version> 1.18 </api-version>
-    <open-source> yes </open-source>
-    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
-    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
-    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
-    <description> Garmin, Navico and Raymarine radar support
-WARNING: OPENGL MODE IS REQUIRED!
-Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
-When a compass heading is provided it will allow radar overlay on the chart(s).
-It also allows separate display of a traditional radar picture (PPI).
-Supports (M)ARPA (even on radars that do not support this themselves),
-Guard zones, AIS overlay on PPI, and various radar dependent features
-such as dual radar range and Doppler.
- </description>
-    <target>flatpak-aarch64</target>
-    <target-version>25.08</target-version>
-    <target-arch>aarch64</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.2-beta-flatpak-aarch64-A64-25.08-tarball/versions/v5.7.2-beta/Radar-v5.7.2-beta_flatpak-aarch64-25.08-aarch64.tar.gz </tarball-url>
-    <tarball-checksum> 22772647539012ace10a43851267a314de68cbf05b68d78f9ce55d627effca1d </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> pypilot </name>
@@ -2842,31 +2767,6 @@ OCPN_DRAW (OD) is a plugin that extends the capability of OCPN to include non-st
 https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.8.58.0-android-armhf-16-android-armhf-tarball/versions/1.8.58.0+7949.18b94d9/ocpn_draw_pi-1.8.58.0-android-armhf-16-android-armhf.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/draw.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name> Radar </name>
-    <version> v5.7.2-beta </version>
-    <release> 0 </release>
-    <summary> Overlays the radar picture on OpenCPN </summary>
-    <api-version> 1.18 </api-version>
-    <open-source> yes </open-source>
-    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
-    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
-    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
-    <description> Garmin, Navico and Raymarine radar support
-WARNING: OPENGL MODE IS REQUIRED!
-Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
-When a compass heading is provided it will allow radar overlay on the chart(s).
-It also allows separate display of a traditional radar picture (PPI).
-Supports (M)ARPA (even on radars that do not support this themselves),
-Guard zones, AIS overlay on PPI, and various radar dependent features
-such as dual radar range and Doppler.
- </description>
-    <target>darwin-wx32</target>
-    <target-version>10</target-version>
-    <target-arch>arm64;x86_64</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.2-beta-darwin-wx32-universal-10-tarball/versions/v5.7.2-beta/Radar-v5.7.2-beta_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
-    <tarball-checksum> 9a8b643ad558dfbc098967986ddeeebdc334b23d083b3ea35844a3bf52896b74 </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Celestial Navigation </name>
@@ -3505,31 +3405,6 @@ OCPN_DRAW (OD) is a plugin that extends the capability of OCPN to include non-st
 https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.8.58.0-android-arm64-16-android-arm64-tarball/versions/1.8.58.0+7952.18b94d9/ocpn_draw_pi-1.8.58.0-android-arm64-16-android-arm64.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/draw.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name> Radar </name>
-    <version> v5.7.2-beta </version>
-    <release> 0 </release>
-    <summary> Overlays the radar picture on OpenCPN </summary>
-    <api-version> 1.18 </api-version>
-    <open-source> yes </open-source>
-    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
-    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
-    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
-    <description> Garmin, Navico and Raymarine radar support
-WARNING: OPENGL MODE IS REQUIRED!
-Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
-When a compass heading is provided it will allow radar overlay on the chart(s).
-It also allows separate display of a traditional radar picture (PPI).
-Supports (M)ARPA (even on radars that do not support this themselves),
-Guard zones, AIS overlay on PPI, and various radar dependent features
-such as dual radar range and Doppler.
- </description>
-    <target>debian-x86_64</target>
-    <target-version>13</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.2-beta-debian-x86_64-13-tarball/versions/v5.7.2-beta/Radar-v5.7.2-beta_debian-x86_64-13-x86_64.tar.gz </tarball-url>
-    <tarball-checksum> 12b35fc32d67007123b937ea2920316ed9ea721aebcd902381afab9127aaf6f8 </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Admiralty Tide Tables Calculation </name>
@@ -5664,6 +5539,31 @@ https://dl.cloudsmith.io/public/opencpn/findit-beta/raw/names/findit_pi-1.3.56.8
     <info-url> https://opencpn.org/OpenCPN/plugins/findit.html </info-url>
   </plugin>
   <plugin version="1">
+    <name> Radar </name>
+    <version> v5.7.3-beta </version>
+    <release> 0 </release>
+    <summary> Overlays the radar picture on OpenCPN </summary>
+    <api-version> 1.18 </api-version>
+    <open-source> yes </open-source>
+    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
+    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
+    <description> Garmin, Navico and Raymarine radar support
+WARNING: OPENGL MODE IS REQUIRED!
+Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
+When a compass heading is provided it will allow radar overlay on the chart(s).
+It also allows separate display of a traditional radar picture (PPI).
+Supports (M)ARPA (even on radars that do not support this themselves),
+Guard zones, AIS overlay on PPI, and various radar dependent features
+such as dual radar range and Doppler.
+ </description>
+    <target>debian-armhf</target>
+    <target-version>12</target-version>
+    <target-arch>armhf</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.3-beta-debian-armhf-A32-12-tarball/versions/v5.7.3-beta/Radar-v5.7.3-beta_debian-armhf-12-armhf.tar.gz </tarball-url>
+    <tarball-checksum> 8a42efa1716bad661bb605af2c43c6a1fdef3975b2c04ee4b7539da9135b2955 </tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> Logbook </name>
     <version> v1.4.34.0 </version>
     <release> 0 </release>
@@ -5930,31 +5830,6 @@ easier future predictions.
     <target-arch>x86_64</target-arch>
     <tarball-url> https://dl.cloudsmith.io/public/opencpn/tidefinder-beta/raw/names/TideFinder-1.4-ubuntu-gtk3-18.04-tarball/versions/1.4.3+1307.v1.4.3-beta/TideFinder-1.4.3+1307.v1.4.3-beta_ubuntu-gtk3-18.04-x86_64.tar.gz </tarball-url>
     <tarball-checksum> 23d27d8179e5f2abb6aa2b61c2b8492881a1143004f087d065c2756b0159900d </tarball-checksum>
-  </plugin>
-  <plugin version="1">
-    <name> Radar </name>
-    <version> v5.7.2-beta </version>
-    <release> 0 </release>
-    <summary> Overlays the radar picture on OpenCPN </summary>
-    <api-version> 1.18 </api-version>
-    <open-source> yes </open-source>
-    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
-    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
-    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
-    <description> Garmin, Navico and Raymarine radar support
-WARNING: OPENGL MODE IS REQUIRED!
-Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
-When a compass heading is provided it will allow radar overlay on the chart(s).
-It also allows separate display of a traditional radar picture (PPI).
-Supports (M)ARPA (even on radars that do not support this themselves),
-Guard zones, AIS overlay on PPI, and various radar dependent features
-such as dual radar range and Doppler.
- </description>
-    <target>debian-armhf</target>
-    <target-version>13</target-version>
-    <target-arch>armhf</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.2-beta-debian-armhf-A32-13-tarball/versions/v5.7.2-beta/Radar-v5.7.2-beta_debian-armhf-13-armhf.tar.gz </tarball-url>
-    <tarball-checksum> a1c9b050f5db2a82adc5542f78c6513946f0ffa04b34b6714495b5af659ba4ef </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> VDR </name>
@@ -6390,6 +6265,31 @@ Dashboard PlugIn with Tactics for OpenCPN Provides navigation instruments enhanc
 https://dl.cloudsmith.io/public/opencpn/dashboardtactics-beta/raw/names/dashboard_tactics_pi-1.7.61.0-darwin-wx32-arm64-x86_64-11.4-macos-tarball/versions/v1.7.61.0/dashboard_tactics_pi-1.7.61.0-darwin-wx32-arm64-x86_64-11.4-macos.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/dashboardtactics.html </info-url>
+  </plugin>
+  <plugin version="1">
+    <name> Radar </name>
+    <version> v5.7.3-beta </version>
+    <release> 0 </release>
+    <summary> Overlays the radar picture on OpenCPN </summary>
+    <api-version> 1.18 </api-version>
+    <open-source> yes </open-source>
+    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
+    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
+    <description> Garmin, Navico and Raymarine radar support
+WARNING: OPENGL MODE IS REQUIRED!
+Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
+When a compass heading is provided it will allow radar overlay on the chart(s).
+It also allows separate display of a traditional radar picture (PPI).
+Supports (M)ARPA (even on radars that do not support this themselves),
+Guard zones, AIS overlay on PPI, and various radar dependent features
+such as dual radar range and Doppler.
+ </description>
+    <target>flatpak-x86_64</target>
+    <target-version>22.08</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.3-beta-flatpak-x86_64-22.08-tarball/versions/v5.7.3-beta/Radar-v5.7.3-beta_flatpak-x86_64-22.08-x86_64.tar.gz </tarball-url>
+    <tarball-checksum> 9b35e352da5524bd0cd1972b882b73fddfc434dfc0f1e13bcd84cd788d9b6760 </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Calculator </name>
@@ -7024,6 +6924,31 @@ easier future predictions.
     <target-arch>x86_64</target-arch>
     <tarball-url> https://dl.cloudsmith.io/public/opencpn/tidefinder-beta/raw/names/TideFinder-1.4-ubuntu-18.04-tarball/versions/1.4.3+1314.v1.4.3-beta/TideFinder-1.4.3+1314.v1.4.3-beta_ubuntu-18.04-x86_64.tar.gz </tarball-url>
     <tarball-checksum> 800f58962c6200dfc94f7967aa23208f7d1b3f151f290612391932e48de3c46a </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> Radar </name>
+    <version> v5.7.3-beta </version>
+    <release> 0 </release>
+    <summary> Overlays the radar picture on OpenCPN </summary>
+    <api-version> 1.18 </api-version>
+    <open-source> yes </open-source>
+    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
+    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
+    <description> Garmin, Navico and Raymarine radar support
+WARNING: OPENGL MODE IS REQUIRED!
+Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
+When a compass heading is provided it will allow radar overlay on the chart(s).
+It also allows separate display of a traditional radar picture (PPI).
+Supports (M)ARPA (even on radars that do not support this themselves),
+Guard zones, AIS overlay on PPI, and various radar dependent features
+such as dual radar range and Doppler.
+ </description>
+    <target>debian-x86_64</target>
+    <target-version>13</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.3-beta-debian-x86_64-13-tarball/versions/v5.7.3-beta/Radar-v5.7.3-beta_debian-x86_64-13-x86_64.tar.gz </tarball-url>
+    <tarball-checksum> 4b6a9c0f10288b94d91b5d4a7e86498d28f1f2e1721fb73ad2afb9639bc7de36 </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> pypilot </name>
@@ -7967,6 +7892,31 @@ https://dl.cloudsmith.io/public/opencpn/raymarine-autopilot-prod/raw/names/rayma
     <tarball-checksum>c41a208f3a484e13cd0e6307caf83064fb0d0a9ae41faba131b9400647ea9a2b</tarball-checksum>
   </plugin>
   <plugin version="1">
+    <name> Radar </name>
+    <version> v5.7.3-beta </version>
+    <release> 0 </release>
+    <summary> Overlays the radar picture on OpenCPN </summary>
+    <api-version> 1.18 </api-version>
+    <open-source> yes </open-source>
+    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
+    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
+    <description> Garmin, Navico and Raymarine radar support
+WARNING: OPENGL MODE IS REQUIRED!
+Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
+When a compass heading is provided it will allow radar overlay on the chart(s).
+It also allows separate display of a traditional radar picture (PPI).
+Supports (M)ARPA (even on radars that do not support this themselves),
+Guard zones, AIS overlay on PPI, and various radar dependent features
+such as dual radar range and Doppler.
+ </description>
+    <target>debian-arm64</target>
+    <target-version>12</target-version>
+    <target-arch>arm64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.3-beta-debian-arm64-A64-12-tarball/versions/v5.7.3-beta/Radar-v5.7.3-beta_debian-arm64-12-arm64.tar.gz </tarball-url>
+    <tarball-checksum> a606a72d629f95313b74b2d89a46858422dbf86bb93dab4eae31c6bec0857ea9 </tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> OCPN Draw </name>
     <version> 1.8.63.0 </version>
     <release> 0 </release>
@@ -8496,6 +8446,31 @@ search LogbookKonni
     <target-arch>armhf</target-arch>
     <tarball-url> https://dl.cloudsmith.io/public/opencpn/logbookkonni-prod/raw/names/Logbook-v1.4.34.0-debian-armhf-A32-12-tarball/versions/v1.4.34.0/Logbook-v1.4.34.0_debian-armhf-12-armhf.tar.gz </tarball-url>
     <tarball-checksum> e52e28666efbb1e02061798a621baead1a3e624d3e101b8c61bda81fbee4a3d9 </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> Radar </name>
+    <version> v5.7.3-beta </version>
+    <release> 0 </release>
+    <summary> Overlays the radar picture on OpenCPN </summary>
+    <api-version> 1.18 </api-version>
+    <open-source> yes </open-source>
+    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
+    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
+    <description> Garmin, Navico and Raymarine radar support
+WARNING: OPENGL MODE IS REQUIRED!
+Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
+When a compass heading is provided it will allow radar overlay on the chart(s).
+It also allows separate display of a traditional radar picture (PPI).
+Supports (M)ARPA (even on radars that do not support this themselves),
+Guard zones, AIS overlay on PPI, and various radar dependent features
+such as dual radar range and Doppler.
+ </description>
+    <target>darwin-wx32</target>
+    <target-version>10</target-version>
+    <target-arch>arm64;x86_64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.3-beta-darwin-wx32-universal-10-tarball/versions/v5.7.3-beta/Radar-v5.7.3-beta_darwin-wx32-10-arm64-x86_64.tar.gz </tarball-url>
+    <tarball-checksum> 7b9c95597ecdb4f84227f2ed5bdfd9a8f15bffa9e30410e0a66782aec99fec36 </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> pypilot </name>
@@ -9471,6 +9446,31 @@ https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.
     <tarball-checksum> 803bc52448f9a8e56fb328b74c4528d7e58246f86a3a0d20e29c1d0b746a2acc </tarball-checksum>
   </plugin>
   <plugin version="1">
+    <name> Radar </name>
+    <version> v5.7.3-beta </version>
+    <release> 0 </release>
+    <summary> Overlays the radar picture on OpenCPN </summary>
+    <api-version> 1.18 </api-version>
+    <open-source> yes </open-source>
+    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
+    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
+    <description> Garmin, Navico and Raymarine radar support
+WARNING: OPENGL MODE IS REQUIRED!
+Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
+When a compass heading is provided it will allow radar overlay on the chart(s).
+It also allows separate display of a traditional radar picture (PPI).
+Supports (M)ARPA (even on radars that do not support this themselves),
+Guard zones, AIS overlay on PPI, and various radar dependent features
+such as dual radar range and Doppler.
+ </description>
+    <target>flatpak-aarch64</target>
+    <target-version>24.08</target-version>
+    <target-arch>aarch64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.3-beta-flatpak-aarch64-A64-24.08-tarball/versions/v5.7.3-beta/Radar-v5.7.3-beta_flatpak-aarch64-24.08-aarch64.tar.gz </tarball-url>
+    <tarball-checksum> db93b7a05f2048c744863327db34ac1dbf5c76139039edb4e6ca6e1184ad321e </tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> Windvane </name>
     <version> 1.0.28.0 </version>
     <release> 0 </release>
@@ -9750,31 +9750,6 @@ https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.
     <info-url> https://opencpn.org/OpenCPN/plugins/draw.html </info-url>
   </plugin>
   <plugin version="1">
-    <name> Radar </name>
-    <version> v5.7.2-beta </version>
-    <release> 0 </release>
-    <summary> Overlays the radar picture on OpenCPN </summary>
-    <api-version> 1.18 </api-version>
-    <open-source> yes </open-source>
-    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
-    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
-    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
-    <description> Garmin, Navico and Raymarine radar support
-WARNING: OPENGL MODE IS REQUIRED!
-Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
-When a compass heading is provided it will allow radar overlay on the chart(s).
-It also allows separate display of a traditional radar picture (PPI).
-Supports (M)ARPA (even on radars that do not support this themselves),
-Guard zones, AIS overlay on PPI, and various radar dependent features
-such as dual radar range and Doppler.
- </description>
-    <target>flatpak-x86_64</target>
-    <target-version>24.08</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.2-beta-flatpak-x86_64-24.08-tarball/versions/v5.7.2-beta/Radar-v5.7.2-beta_flatpak-x86_64-24.08-x86_64.tar.gz </tarball-url>
-    <tarball-checksum> dceb4f743db444912ac01a7a28d70d406447a5e7ad025acbfaebee7d90a869a7 </tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> frcurrents </name>
     <version> v1.0.2-beta1 </version>
     <release>  </release>
@@ -9987,31 +9962,6 @@ The builtin status bar (disable from the User Interface tab) has limited configu
 https://dl.cloudsmith.io/public/opencpn/statusbar-prod/raw/names/statusbar_pi-1.1.12.0-debian-x86_64-10-buster-tarball/versions/v1.1.12.0/statusbar_pi-1.1.12.0-debian-x86_64-10-buster.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/statusbar.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name> Radar </name>
-    <version> v5.7.2-beta </version>
-    <release> 0 </release>
-    <summary> Overlays the radar picture on OpenCPN </summary>
-    <api-version> 1.18 </api-version>
-    <open-source> yes </open-source>
-    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
-    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
-    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
-    <description> Garmin, Navico and Raymarine radar support
-WARNING: OPENGL MODE IS REQUIRED!
-Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
-When a compass heading is provided it will allow radar overlay on the chart(s).
-It also allows separate display of a traditional radar picture (PPI).
-Supports (M)ARPA (even on radars that do not support this themselves),
-Guard zones, AIS overlay on PPI, and various radar dependent features
-such as dual radar range and Doppler.
- </description>
-    <target>flatpak-aarch64</target>
-    <target-version>22.08</target-version>
-    <target-arch>aarch64</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.2-beta-flatpak-aarch64-A64-22.08-tarball/versions/v5.7.2-beta/Radar-v5.7.2-beta_flatpak-aarch64-22.08-aarch64.tar.gz </tarball-url>
-    <tarball-checksum> 168939c27b9fc2890a2c7e98358fda21816776dc35813aa22703a0dcf26c6756 </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name>IACFleet</name>
@@ -10290,31 +10240,6 @@ https://dl.cloudsmith.io/public/steven-adler/engineplugin-prod/raw/names/engine_
     <target-arch>x86</target-arch>
     <tarball-url>https://dl.cloudsmith.io/public/nohal/nsk_pi-stable/raw/names/NSK-v0.5.0-msvc-wx32-10-tarball/versions/v0.5.0/NSK-v0.5.0_msvc-wx32-10-x86.tar.gz</tarball-url>
     <tarball-checksum>87b323a0667013c89383b735b4b084fe7294f199fd7b7b2d16f607782ff5a82d</tarball-checksum>
-  </plugin>
-  <plugin version="1">
-    <name> Radar </name>
-    <version> v5.7.2-beta </version>
-    <release> 0 </release>
-    <summary> Overlays the radar picture on OpenCPN </summary>
-    <api-version> 1.18 </api-version>
-    <open-source> yes </open-source>
-    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
-    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
-    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
-    <description> Garmin, Navico and Raymarine radar support
-WARNING: OPENGL MODE IS REQUIRED!
-Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
-When a compass heading is provided it will allow radar overlay on the chart(s).
-It also allows separate display of a traditional radar picture (PPI).
-Supports (M)ARPA (even on radars that do not support this themselves),
-Guard zones, AIS overlay on PPI, and various radar dependent features
-such as dual radar range and Doppler.
- </description>
-    <target>flatpak-x86_64</target>
-    <target-version>22.08</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.2-beta-flatpak-x86_64-22.08-tarball/versions/v5.7.2-beta/Radar-v5.7.2-beta_flatpak-x86_64-22.08-x86_64.tar.gz </tarball-url>
-    <tarball-checksum> 75c2be256bb66b83272738cef0a0132197a2c316a55a03f4de29506383c4ee11 </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Windvane </name>
@@ -10739,31 +10664,6 @@ https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.
     <info-url> https://opencpn.org/OpenCPN/plugins/draw.html </info-url>
   </plugin>
   <plugin version="1">
-    <name> Radar </name>
-    <version> v5.7.2-beta </version>
-    <release> 0 </release>
-    <summary> Overlays the radar picture on OpenCPN </summary>
-    <api-version> 1.18 </api-version>
-    <open-source> yes </open-source>
-    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
-    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
-    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
-    <description> Garmin, Navico and Raymarine radar support
-WARNING: OPENGL MODE IS REQUIRED!
-Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
-When a compass heading is provided it will allow radar overlay on the chart(s).
-It also allows separate display of a traditional radar picture (PPI).
-Supports (M)ARPA (even on radars that do not support this themselves),
-Guard zones, AIS overlay on PPI, and various radar dependent features
-such as dual radar range and Doppler.
- </description>
-    <target>msvc-wx32</target>
-    <target-version>10</target-version>
-    <target-arch>x86</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.2-beta-msvc-wx32-10-tarball/versions/v5.7.2-beta/Radar-v5.7.2-beta_msvc-wx32-10-x86.tar.gz </tarball-url>
-    <tarball-checksum> 07034bcd3747be394b993715a74327b1e5e1d425498c9beaf6cd54521978f1be </tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> AIS Radar view </name>
     <version> 1.4.11.5 </version>
     <release> 5 </release>
@@ -10828,31 +10728,6 @@ Admiralty tide calculations
 https://dl.cloudsmith.io/public/opencpn/admiralty-tide-prod/raw/names/admiralty_tide_tables_pi-0.1.18.0-debian-armhf-12-bookworm-armhf-tarball/versions/v0.1.18.0/admiralty_tide_tables_pi-0.1.18.0-debian-armhf-12-bookworm-armhf.tar.gz
 </tarball-url>
     <info-url> https://opencpn-manuals.github.io/main/admiralty/index.html </info-url>
-  </plugin>
-  <plugin version="1">
-    <name> Radar </name>
-    <version> v5.7.2-beta </version>
-    <release> 0 </release>
-    <summary> Overlays the radar picture on OpenCPN </summary>
-    <api-version> 1.18 </api-version>
-    <open-source> yes </open-source>
-    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
-    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
-    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
-    <description> Garmin, Navico and Raymarine radar support
-WARNING: OPENGL MODE IS REQUIRED!
-Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
-When a compass heading is provided it will allow radar overlay on the chart(s).
-It also allows separate display of a traditional radar picture (PPI).
-Supports (M)ARPA (even on radars that do not support this themselves),
-Guard zones, AIS overlay on PPI, and various radar dependent features
-such as dual radar range and Doppler.
- </description>
-    <target>debian-arm64</target>
-    <target-version>12</target-version>
-    <target-arch>arm64</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.2-beta-debian-arm64-A64-12-tarball/versions/v5.7.2-beta/Radar-v5.7.2-beta_debian-arm64-12-arm64.tar.gz </tarball-url>
-    <tarball-checksum> 9c0e3b65db1436bdfb49770e491b373237e759a80db4c3f30ce829cc95a52538 </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Mayara </name>
@@ -11885,6 +11760,31 @@ https://dl.cloudsmith.io/public/opencpn/aisradar-prod/raw/names/aisradar_pi-1.4.
     <info-url> https://opencpn.org/OpenCPN/plugins/aisradarview.html </info-url>
   </plugin>
   <plugin version="1">
+    <name> Radar </name>
+    <version> v5.7.3-beta </version>
+    <release> 0 </release>
+    <summary> Overlays the radar picture on OpenCPN </summary>
+    <api-version> 1.18 </api-version>
+    <open-source> yes </open-source>
+    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
+    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
+    <description> Garmin, Navico and Raymarine radar support
+WARNING: OPENGL MODE IS REQUIRED!
+Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
+When a compass heading is provided it will allow radar overlay on the chart(s).
+It also allows separate display of a traditional radar picture (PPI).
+Supports (M)ARPA (even on radars that do not support this themselves),
+Guard zones, AIS overlay on PPI, and various radar dependent features
+such as dual radar range and Doppler.
+ </description>
+    <target>flatpak-x86_64</target>
+    <target-version>25.08</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.3-beta-flatpak-x86_64-25.08-tarball/versions/v5.7.3-beta/Radar-v5.7.3-beta_flatpak-x86_64-25.08-x86_64.tar.gz </tarball-url>
+    <tarball-checksum> 8873f6d3d1be5c04e782e7f9b89fd7ae1722a3d47c0d20a399d65227a4214ea0 </tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> Testplugin </name>
     <version> 1.0.371.0 </version>
     <release> 0 </release>
@@ -11947,6 +11847,31 @@ search LogbookKonni
     <target-arch>x86</target-arch>
     <tarball-url> https://dl.cloudsmith.io/public/opencpn/logbookkonni-prod/raw/names/Logbook-v1.4.34.0-msvc-wx32-10-tarball/versions/v1.4.34.0/Logbook-v1.4.34.0_msvc-wx32-10-x86.tar.gz </tarball-url>
     <tarball-checksum> 93b42b09dff4546d37d80ddd4ee8f7b8bdb7ba3060b68a7f00f5e18e5504d4c8 </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> Radar </name>
+    <version> v5.7.3-beta </version>
+    <release> 0 </release>
+    <summary> Overlays the radar picture on OpenCPN </summary>
+    <api-version> 1.18 </api-version>
+    <open-source> yes </open-source>
+    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
+    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
+    <description> Garmin, Navico and Raymarine radar support
+WARNING: OPENGL MODE IS REQUIRED!
+Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
+When a compass heading is provided it will allow radar overlay on the chart(s).
+It also allows separate display of a traditional radar picture (PPI).
+Supports (M)ARPA (even on radars that do not support this themselves),
+Guard zones, AIS overlay on PPI, and various radar dependent features
+such as dual radar range and Doppler.
+ </description>
+    <target>debian-armhf</target>
+    <target-version>13</target-version>
+    <target-arch>armhf</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.3-beta-debian-armhf-A32-13-tarball/versions/v5.7.3-beta/Radar-v5.7.3-beta_debian-armhf-13-armhf.tar.gz </tarball-url>
+    <tarball-checksum> 28a74c205ac4ff8f51ea5a4b6a7167a1dae7508a1c67401182c1e78c73659ffe </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Tactics </name>
@@ -12159,6 +12084,31 @@ easier future predictions.
     <target-arch>armhf</target-arch>
     <tarball-url> https://dl.cloudsmith.io/public/opencpn/tidefinder-beta/raw/names/TideFinder-1.4-raspbian-10-tarball/versions/1.4.3+1310.v1.4.3-beta/TideFinder-1.4.3+1310.v1.4.3-beta_raspbian-10-armhf.tar.gz </tarball-url>
     <tarball-checksum> 4debb26687970fce3b254ab101e3058ab6d594a8278480a1936b798a89a82bd4 </tarball-checksum>
+  </plugin>
+  <plugin version="1">
+    <name> Radar </name>
+    <version> v5.7.3-beta </version>
+    <release> 0 </release>
+    <summary> Overlays the radar picture on OpenCPN </summary>
+    <api-version> 1.18 </api-version>
+    <open-source> yes </open-source>
+    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
+    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
+    <description> Garmin, Navico and Raymarine radar support
+WARNING: OPENGL MODE IS REQUIRED!
+Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
+When a compass heading is provided it will allow radar overlay on the chart(s).
+It also allows separate display of a traditional radar picture (PPI).
+Supports (M)ARPA (even on radars that do not support this themselves),
+Guard zones, AIS overlay on PPI, and various radar dependent features
+such as dual radar range and Doppler.
+ </description>
+    <target>flatpak-aarch64</target>
+    <target-version>22.08</target-version>
+    <target-arch>aarch64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.3-beta-flatpak-aarch64-A64-22.08-tarball/versions/v5.7.3-beta/Radar-v5.7.3-beta_flatpak-aarch64-22.08-aarch64.tar.gz </tarball-url>
+    <tarball-checksum> 8ae377f3b87591589e3575d31e93850852f1f12615a94cb529688b45918d785e </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> OCPN Draw </name>
@@ -12994,6 +12944,31 @@ https://dl.cloudsmith.io/public/steven-adler/engineplugin-prod/raw/names/engine_
     <info-url> https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:developer_manual:plugins:beta_plugins:engine-dash </info-url>
   </plugin>
   <plugin version="1">
+    <name> Radar </name>
+    <version> v5.7.3-beta </version>
+    <release> 0 </release>
+    <summary> Overlays the radar picture on OpenCPN </summary>
+    <api-version> 1.18 </api-version>
+    <open-source> yes </open-source>
+    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
+    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
+    <description> Garmin, Navico and Raymarine radar support
+WARNING: OPENGL MODE IS REQUIRED!
+Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
+When a compass heading is provided it will allow radar overlay on the chart(s).
+It also allows separate display of a traditional radar picture (PPI).
+Supports (M)ARPA (even on radars that do not support this themselves),
+Guard zones, AIS overlay on PPI, and various radar dependent features
+such as dual radar range and Doppler.
+ </description>
+    <target>msvc-wx32</target>
+    <target-version>10</target-version>
+    <target-arch>x86</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.3-beta-msvc-wx32-10-tarball/versions/v5.7.3-beta/Radar-v5.7.3-beta_msvc-wx32-10-x86.tar.gz </tarball-url>
+    <tarball-checksum> 33a70759ad9ee9af85152fea8d01073e2a2a421cc63e10e4ccc341fffd9473a3 </tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> Autopilot Route </name>
     <version> 0.4.31.0 </version>
     <release> 0 </release>
@@ -13572,6 +13547,31 @@ Race Start Display, A simple tool for yacht racing, Displays countdown timer, di
 https://dl.cloudsmith.io/public/steven-adler/racingplugin-prod/raw/names/race_start_display_pi-1.1.0.0-darwin-x86_64-10.13.6-macos-tarball/versions/v1.1/race_start_display_pi-1.1.0.0-darwin-x86_64-10.13.6-macos.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/wiki/dokuwiki/doku.php?id=opencpn:developer_manual:plugins:beta_plugins:twocan_pi </info-url>
+  </plugin>
+  <plugin version="1">
+    <name> Radar </name>
+    <version> v5.7.3-beta </version>
+    <release> 0 </release>
+    <summary> Overlays the radar picture on OpenCPN </summary>
+    <api-version> 1.18 </api-version>
+    <open-source> yes </open-source>
+    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
+    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
+    <description> Garmin, Navico and Raymarine radar support
+WARNING: OPENGL MODE IS REQUIRED!
+Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
+When a compass heading is provided it will allow radar overlay on the chart(s).
+It also allows separate display of a traditional radar picture (PPI).
+Supports (M)ARPA (even on radars that do not support this themselves),
+Guard zones, AIS overlay on PPI, and various radar dependent features
+such as dual radar range and Doppler.
+ </description>
+    <target>debian-x86_64</target>
+    <target-version>12</target-version>
+    <target-arch>x86_64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.3-beta-debian-x86_64-12-tarball/versions/v5.7.3-beta/Radar-v5.7.3-beta_debian-x86_64-12-x86_64.tar.gz </tarball-url>
+    <tarball-checksum> d86f69fb121d7e8bc8687f224e13eebfaffc7a1d18866aac4b4e7b5273ca167a </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Raymarine autopilot </name>
@@ -15497,31 +15497,6 @@ https://dl.cloudsmith.io/public/opencpn/rtlsdr-prod/raw/names/rtlsdr_pi-1.4.8.0-
     <tarball-checksum> 14e7364138973c2f4dae0be23a451ad846a78f2a0521abdf5095127f615bc764 </tarball-checksum>
   </plugin>
   <plugin version="1">
-    <name> Radar </name>
-    <version> v5.7.2-beta </version>
-    <release> 0 </release>
-    <summary> Overlays the radar picture on OpenCPN </summary>
-    <api-version> 1.18 </api-version>
-    <open-source> yes </open-source>
-    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
-    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
-    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
-    <description> Garmin, Navico and Raymarine radar support
-WARNING: OPENGL MODE IS REQUIRED!
-Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
-When a compass heading is provided it will allow radar overlay on the chart(s).
-It also allows separate display of a traditional radar picture (PPI).
-Supports (M)ARPA (even on radars that do not support this themselves),
-Guard zones, AIS overlay on PPI, and various radar dependent features
-such as dual radar range and Doppler.
- </description>
-    <target>debian-arm64</target>
-    <target-version>13</target-version>
-    <target-arch>arm64</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.2-beta-debian-arm64-A64-13-tarball/versions/v5.7.2-beta/Radar-v5.7.2-beta_debian-arm64-13-arm64.tar.gz </tarball-url>
-    <tarball-checksum> 5770d7b61aa2a480b66b39bb92ea9e458968441c33c995a27b282281ddf289ea </tarball-checksum>
-  </plugin>
-  <plugin version="1">
     <name> Logbook </name>
     <version> v1.4.34.0 </version>
     <release> 0 </release>
@@ -17236,6 +17211,31 @@ https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.
     <info-url> https://opencpn.org/OpenCPN/plugins/draw.html </info-url>
   </plugin>
   <plugin version="1">
+    <name> Radar </name>
+    <version> v5.7.3-beta </version>
+    <release> 0 </release>
+    <summary> Overlays the radar picture on OpenCPN </summary>
+    <api-version> 1.18 </api-version>
+    <open-source> yes </open-source>
+    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
+    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
+    <description> Garmin, Navico and Raymarine radar support
+WARNING: OPENGL MODE IS REQUIRED!
+Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
+When a compass heading is provided it will allow radar overlay on the chart(s).
+It also allows separate display of a traditional radar picture (PPI).
+Supports (M)ARPA (even on radars that do not support this themselves),
+Guard zones, AIS overlay on PPI, and various radar dependent features
+such as dual radar range and Doppler.
+ </description>
+    <target>flatpak-aarch64</target>
+    <target-version>25.08</target-version>
+    <target-arch>aarch64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.3-beta-flatpak-aarch64-A64-25.08-tarball/versions/v5.7.3-beta/Radar-v5.7.3-beta_flatpak-aarch64-25.08-aarch64.tar.gz </tarball-url>
+    <tarball-checksum> 8c69f011cb104d78a444d650209f3f04a886be50d61dae57c534f09fe34277be </tarball-checksum>
+  </plugin>
+  <plugin version="1">
     <name> StatusBar </name>
     <version> 1.1.12.0 </version>
     <release> 0 </release>
@@ -17278,6 +17278,31 @@ OCPN_DRAW (OD) is a plugin that extends the capability of OCPN to include non-st
 https://dl.cloudsmith.io/public/opencpn/ocpn_draw-beta/raw/names/ocpn_draw_pi-1.8.58.0-darwin-wx315-x86_64-12.6.3-macos-tarball/versions/1.8.58.0+7945.18b94d9/ocpn_draw_pi-1.8.58.0-darwin-wx315-x86_64-12.6.3-macos.tar.gz
 </tarball-url>
     <info-url> https://opencpn.org/OpenCPN/plugins/draw.html </info-url>
+  </plugin>
+  <plugin version="1">
+    <name> Radar </name>
+    <version> v5.7.3-beta </version>
+    <release> 0 </release>
+    <summary> Overlays the radar picture on OpenCPN </summary>
+    <api-version> 1.18 </api-version>
+    <open-source> yes </open-source>
+    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
+    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
+    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
+    <description> Garmin, Navico and Raymarine radar support
+WARNING: OPENGL MODE IS REQUIRED!
+Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
+When a compass heading is provided it will allow radar overlay on the chart(s).
+It also allows separate display of a traditional radar picture (PPI).
+Supports (M)ARPA (even on radars that do not support this themselves),
+Guard zones, AIS overlay on PPI, and various radar dependent features
+such as dual radar range and Doppler.
+ </description>
+    <target>debian-arm64</target>
+    <target-version>13</target-version>
+    <target-arch>arm64</target-arch>
+    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.3-beta-debian-arm64-A64-13-tarball/versions/v5.7.3-beta/Radar-v5.7.3-beta_debian-arm64-13-arm64.tar.gz </tarball-url>
+    <tarball-checksum> 2d1dc8531071ee869d46b88cb842fbda027cfaa6cd2ac46505e842f003478117 </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name>ObjSearch</name>
@@ -18417,31 +18442,6 @@ data from itself. This can be replayed to simulate collision situations.
     <target-arch>x86_64</target-arch>
     <tarball-url> https://dl.cloudsmith.io/public/opencpn/shipdriver-beta/raw/names/ShipDriver-v3.3.0-beta7-darwin-wx32-10-tarball/versions/v3.3.0-beta7/ShipDriver-v3.3.0-beta7_darwin-wx32-10-x86_64.tar.gz </tarball-url>
     <tarball-checksum> b1cdb0f4c17f3185891a588ec9b1c5aa72cb03f98df7abb013579622e5001303 </tarball-checksum>
-  </plugin>
-  <plugin version="1">
-    <name> Radar </name>
-    <version> v5.7.2-beta </version>
-    <release> 0 </release>
-    <summary> Overlays the radar picture on OpenCPN </summary>
-    <api-version> 1.18 </api-version>
-    <open-source> yes </open-source>
-    <author> Hakan Svensson / Douwe Fokkema / Kees Verruijt / David S Register </author>
-    <source> https://github.com/opencpn-radar-pi/radar_pi </source>
-    <info-url> https://opencpn.org/OpenCPN/plugins/radarPI.html </info-url>
-    <description> Garmin, Navico and Raymarine radar support
-WARNING: OPENGL MODE IS REQUIRED!
-Works with Garmin HD, xHD, Navico BR24, 3G, 4G, HALOxx and several Raymarine radars.
-When a compass heading is provided it will allow radar overlay on the chart(s).
-It also allows separate display of a traditional radar picture (PPI).
-Supports (M)ARPA (even on radars that do not support this themselves),
-Guard zones, AIS overlay on PPI, and various radar dependent features
-such as dual radar range and Doppler.
- </description>
-    <target>flatpak-x86_64</target>
-    <target-version>25.08</target-version>
-    <target-arch>x86_64</target-arch>
-    <tarball-url> https://dl.cloudsmith.io/public/opencpn-radar-pi/radar-beta/raw/names/Radar-v5.7.2-beta-flatpak-x86_64-25.08-tarball/versions/v5.7.2-beta/Radar-v5.7.2-beta_flatpak-x86_64-25.08-x86_64.tar.gz </tarball-url>
-    <tarball-checksum> ee80e26802d268fc8beb606036daf9d6156da4c3704fc283d8c70029086241bb </tarball-checksum>
   </plugin>
   <plugin version="1">
     <name> Plots </name>
